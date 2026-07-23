@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pckup.ai/schemas/design-system-manifest.schema.json",
+  "title": "Pckup design system manifest",
+  "type": "object",
+  "required": [
+    "name",
+    "version",
+    "status",
+    "primarySignature",
+    "entrypoints",
+    "validationCommand"
+  ],
+  "properties": {
+    "name": { "type": "string" },
+    "version": { "type": "string" },
+    "status": { "const": "canonical" },
+    "description": { "type": "string" },
+    "primarySignature": {
+      "type": "object",
+      "required": ["id", "path", "rule"]
+    },
+    "entrypoints": { "type": "object" },
+    "focusedGuidance": { "type": "object" },
+    "sourceArchive": { "type": "object" },
+    "prohibited": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "validationCommand": { "type": "string" }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,604 @@
+{
+  "schemaVersion": "1.0.0",
+  "systemStatus": "definitive",
+  "generatedBy": "scripts/build-inventory.mjs",
+  "defaults": {
+    "logo": "logo.powered-by-senpex.official-final",
+    "icon": "icon.tile.orange",
+    "fullLogoMotion": "motion.logo.full",
+    "displayFont": "font.tasa-orbiter.variable",
+    "bodyFont": "font.ibm-plex-sans.regular"
+  },
+  "policies": {
+    "logoPriority": "Use the BIGGER Powered by Senpex official-final lockup by default, followed by its reverse, monochrome-dark, monochrome-light, and orange variants as surface and reproduction needs require.",
+    "tagline": "The Anything, Anytime, Anywhere artwork is archival only and is not a canonical asset.",
+    "source": "The raw official source archive remains external/private. Canonical copied assets must match the checksums recorded in source/inventory.json.",
+    "publicRepository": "Only the files listed in this manifest are canonical public assets. Application-reference PNGs are excluded because their redistribution rights are unclear."
+  },
+  "summary": {
+    "fileCount": 21,
+    "totalBytes": 2570028,
+    "byMediaType": {
+      "font/otf": 4,
+      "font/ttf": 1,
+      "image/svg+xml": 12,
+      "text/plain": 2,
+      "video/mp4": 2
+    }
+  },
+  "assets": [
+    {
+      "id": "logo.powered-by-senpex.official-final",
+      "category": "logo",
+      "role": "primary-corporate-lockup",
+      "status": "canonical",
+      "priority": 1,
+      "path": "assets/logos/pckup-powered-by-senpex.svg",
+      "bytes": 14080,
+      "mediaType": "image/svg+xml",
+      "sha256": "5efc7969629241795134a92ebb91601d37278126610eaf75d9015db85e4ec2a0",
+      "usage": {
+        "purpose": "Default Pckup identity with the Powered by Senpex endorsement.",
+        "useWhen": [
+          "A full horizontal lockup fits.",
+          "The background is white or a sufficiently light neutral."
+        ],
+        "avoid": [
+          "Do not replace it with the archived tagline.",
+          "Do not use an older, smaller-Senpex lockup."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/SVG/Pckup-Powered by-logo-official-final.svg",
+        "sourceSha256": "5efc7969629241795134a92ebb91601d37278126610eaf75d9015db85e4ec2a0",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "logo.powered-by-senpex.reverse",
+      "category": "logo",
+      "role": "primary-corporate-lockup-variant",
+      "status": "canonical",
+      "priority": 2,
+      "path": "assets/logos/pckup-powered-by-senpex-reverse.svg",
+      "bytes": 14035,
+      "mediaType": "image/svg+xml",
+      "sha256": "7c3a62ad069182c65c89e656eeeaee73717588891b20f81b1c50f0207237e80a",
+      "usage": {
+        "purpose": "Reverse corporate lockup with orange symbol and light lettering.",
+        "useWhen": [
+          "The background is dark and provides sufficient contrast."
+        ],
+        "avoid": [
+          "Do not place on light or visually busy backgrounds."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/SVG/Pckup-Powered by-logo-white-letters.svg",
+        "sourceSha256": "7c3a62ad069182c65c89e656eeeaee73717588891b20f81b1c50f0207237e80a",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "logo.powered-by-senpex.monochrome-dark",
+      "category": "logo",
+      "role": "primary-corporate-lockup-variant",
+      "status": "canonical",
+      "priority": 3,
+      "path": "assets/logos/pckup-powered-by-senpex-monochrome-dark.svg",
+      "bytes": 14080,
+      "mediaType": "image/svg+xml",
+      "sha256": "78bc5b14ce2fb9e552d2d0f56399441da684559032b6c73d3044c1c35d6090fb",
+      "usage": {
+        "purpose": "Single-color dark corporate lockup.",
+        "useWhen": [
+          "A one-color reproduction is required on a white or light surface."
+        ],
+        "avoid": [
+          "Do not use where the dark treatment loses contrast."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/SVG/Pckup-Powered by-logo-all-gray.svg",
+        "sourceSha256": "78bc5b14ce2fb9e552d2d0f56399441da684559032b6c73d3044c1c35d6090fb",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "logo.powered-by-senpex.monochrome-light",
+      "category": "logo",
+      "role": "primary-corporate-lockup-variant",
+      "status": "canonical",
+      "priority": 4,
+      "path": "assets/logos/pckup-powered-by-senpex-monochrome-light.svg",
+      "bytes": 14033,
+      "mediaType": "image/svg+xml",
+      "sha256": "76b6f8b2b9538c3c77902f9b11d5c03c1a01126d46e3747663384fd6eaf04e89",
+      "usage": {
+        "purpose": "Single-color light corporate lockup.",
+        "useWhen": [
+          "A one-color reproduction is required on a dark surface or approved photography overlay."
+        ],
+        "avoid": [
+          "Do not use on white or other light surfaces."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/SVG/Pckup-Powered by-logo-all-white.svg",
+        "sourceSha256": "76b6f8b2b9538c3c77902f9b11d5c03c1a01126d46e3747663384fd6eaf04e89",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "logo.powered-by-senpex.orange",
+      "category": "logo",
+      "role": "primary-corporate-lockup-variant",
+      "status": "canonical",
+      "priority": 5,
+      "path": "assets/logos/pckup-powered-by-senpex-orange.svg",
+      "bytes": 14075,
+      "mediaType": "image/svg+xml",
+      "sha256": "72b904bef416ec36818ac85f02e5827d0c9d308989f641a36b972d59e173fca5",
+      "usage": {
+        "purpose": "Single-color orange corporate lockup.",
+        "useWhen": [
+          "An approved single-orange reproduction is required and final contrast is sufficient."
+        ],
+        "avoid": [
+          "Do not use for normal-size text-equivalent content where contrast fails."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/SVG/Pckup-Powered by-logo-all-orange.svg",
+        "sourceSha256": "72b904bef416ec36818ac85f02e5827d0c9d308989f641a36b972d59e173fca5",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "logo.standalone.dark",
+      "category": "logo",
+      "role": "standalone-lockup",
+      "status": "canonical",
+      "priority": 20,
+      "path": "assets/logos/pckup-logo-dark.svg",
+      "bytes": 1996,
+      "mediaType": "image/svg+xml",
+      "sha256": "eb9d44756f78f2e1b3d33ec507897fc1e39a2b0bcd80940f475fed65523029af",
+      "usage": {
+        "purpose": "Standalone Pckup logo for light surfaces.",
+        "useWhen": [
+          "An approved application explicitly omits the Senpex endorsement."
+        ],
+        "avoid": [
+          "Do not prefer this over the canonical Powered by Senpex lockup."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Logo/SVG/pckup-logo-dark.svg",
+        "sourceSha256": "eb9d44756f78f2e1b3d33ec507897fc1e39a2b0bcd80940f475fed65523029af",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "logo.standalone.light",
+      "category": "logo",
+      "role": "standalone-lockup",
+      "status": "canonical",
+      "priority": 21,
+      "path": "assets/logos/pckup-logo-light.svg",
+      "bytes": 1996,
+      "mediaType": "image/svg+xml",
+      "sha256": "65d384b568756a9a5bfc20c3df7711409856cb3072236036d1ca319865cf1e5b",
+      "usage": {
+        "purpose": "Standalone Pckup logo for dark surfaces.",
+        "useWhen": [
+          "An approved application explicitly omits the Senpex endorsement.",
+          "The background provides sufficient contrast."
+        ],
+        "avoid": [
+          "Do not prefer this over the canonical Powered by Senpex lockup."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Logo/SVG/pckup-logo-light.svg",
+        "sourceSha256": "65d384b568756a9a5bfc20c3df7711409856cb3072236036d1ca319865cf1e5b",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "icon.tile.orange",
+      "category": "icon",
+      "role": "primary-icon-tile",
+      "status": "canonical",
+      "priority": 1,
+      "path": "assets/logos/pckup-icon-orange.svg",
+      "bytes": 677,
+      "mediaType": "image/svg+xml",
+      "sha256": "0d86e94093887466258e53f82357ff7595fefd55487185a27698f68d880142c2",
+      "usage": {
+        "purpose": "Default self-contained orange app, avatar, or social icon tile.",
+        "useWhen": [
+          "A compact square identity is required."
+        ],
+        "avoid": [
+          "Do not extract, recolor, or rearrange the symbol within the tile."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Orange.svg",
+        "sourceSha256": "0d86e94093887466258e53f82357ff7595fefd55487185a27698f68d880142c2",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "icon.tile.dark",
+      "category": "icon",
+      "role": "icon-tile-variant",
+      "status": "canonical",
+      "priority": 2,
+      "path": "assets/logos/pckup-icon-dark.svg",
+      "bytes": 677,
+      "mediaType": "image/svg+xml",
+      "sha256": "cb1d2ef3de721ce40bf6ca02095cbc6bf1b32b2eee9107911bd7e84048bef621",
+      "usage": {
+        "purpose": "Dark self-contained icon tile.",
+        "useWhen": [
+          "The dark tile treatment is approved for the application."
+        ],
+        "avoid": [
+          "Do not recolor or rearrange the artwork."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Dark.svg",
+        "sourceSha256": "cb1d2ef3de721ce40bf6ca02095cbc6bf1b32b2eee9107911bd7e84048bef621",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "icon.tile.light",
+      "category": "icon",
+      "role": "icon-tile-variant",
+      "status": "canonical",
+      "priority": 3,
+      "path": "assets/logos/pckup-icon-light.svg",
+      "bytes": 677,
+      "mediaType": "image/svg+xml",
+      "sha256": "838b0a6c133ec81356cf564ef78d4d86bf51e58a546e089f9ba92fd175626cdb",
+      "usage": {
+        "purpose": "Light self-contained icon tile.",
+        "useWhen": [
+          "The light tile treatment is approved for the application."
+        ],
+        "avoid": [
+          "Do not recolor or rearrange the artwork."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Light.svg",
+        "sourceSha256": "838b0a6c133ec81356cf564ef78d4d86bf51e58a546e089f9ba92fd175626cdb",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "icon.tile.green",
+      "category": "icon",
+      "role": "icon-tile-variant",
+      "status": "canonical",
+      "priority": 4,
+      "path": "assets/logos/pckup-icon-green.svg",
+      "bytes": 656,
+      "mediaType": "image/svg+xml",
+      "sha256": "2f9d7e5e1b32aac717a9653d20a098852b05761dae8505a5d2e9558dfb87e445",
+      "usage": {
+        "purpose": "Special-use green self-contained icon tile.",
+        "useWhen": [
+          "Brand approval specifically calls for the green treatment."
+        ],
+        "avoid": [
+          "Do not treat the green as a general-purpose core palette token."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Green.svg",
+        "sourceSha256": "2f9d7e5e1b32aac717a9653d20a098852b05761dae8505a5d2e9558dfb87e445",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "motif.four-corners",
+      "category": "motif",
+      "role": "decorative-brand-device",
+      "status": "canonical",
+      "priority": 1,
+      "path": "assets/logos/pckup-four-corners.svg",
+      "bytes": 561,
+      "mediaType": "image/svg+xml",
+      "sha256": "885021f88fc64e0968abb7145f4619e26c0e81c6690fab6df472818dc3bff8bc",
+      "usage": {
+        "purpose": "Decorative four-corners brand motif.",
+        "useWhen": [
+          "An approved composition calls for the complete motif."
+        ],
+        "avoid": [
+          "Do not substitute it for the Pckup logo or icon."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Logos/Icon/4 Corners.svg",
+        "sourceSha256": "885021f88fc64e0968abb7145f4619e26c0e81c6690fab6df472818dc3bff8bc",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "motion.logo.full",
+      "category": "motion",
+      "role": "full-lockup-animation",
+      "status": "canonical",
+      "priority": 1,
+      "path": "assets/motion/pckup-logo-full.mp4",
+      "bytes": 1695885,
+      "mediaType": "video/mp4",
+      "sha256": "dd5de018cc0213385df810ae7e10f18823ff8a543d9567e671b8a4d6b78bf761",
+      "usage": {
+        "purpose": "Official full-logo animation.",
+        "useWhen": [
+          "Motion is appropriate, playback is finite, and a static reduced-motion alternative is provided."
+        ],
+        "avoid": [
+          "Do not loop indefinitely or modify timing and artwork."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Motion/Pckup_LogoAni_Full.mp4",
+        "sourceSha256": "dd5de018cc0213385df810ae7e10f18823ff8a543d9567e671b8a4d6b78bf761",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "motion.logo.icon",
+      "category": "motion",
+      "role": "icon-animation",
+      "status": "canonical",
+      "priority": 2,
+      "path": "assets/motion/pckup-logo-icon.mp4",
+      "bytes": 327851,
+      "mediaType": "video/mp4",
+      "sha256": "c437582f8a0c95d169fa56a1dc59a8618eab685b9470ca750183c6a50e92fa8d",
+      "usage": {
+        "purpose": "Official icon-only animation.",
+        "useWhen": [
+          "A compact motion identity is appropriate and a static reduced-motion alternative is provided."
+        ],
+        "avoid": [
+          "Do not loop indefinitely or modify timing and artwork."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Motion/Pckup_LogoAni_Icon.mp4",
+        "sourceSha256": "c437582f8a0c95d169fa56a1dc59a8618eab685b9470ca750183c6a50e92fa8d",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "font.tasa-orbiter.variable",
+      "category": "font",
+      "role": "display-typeface",
+      "status": "canonical",
+      "priority": 1,
+      "path": "assets/fonts/tasa-orbiter/TASAOrbiter-VariableFont_wght.ttf",
+      "bytes": 176460,
+      "mediaType": "font/ttf",
+      "sha256": "4ecab99980d9c57403f3f8bf26184095236f5745dea93c8e1e1a233076cf17c3",
+      "usage": {
+        "purpose": "Canonical TASA Orbiter display-font source.",
+        "useWhen": [
+          "Rendering approved display, headline, or stat roles."
+        ],
+        "avoid": [
+          "Do not synthesize unavailable styles."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Fonts/TASA_Orbiter/TASAOrbiter-VariableFont_wght.ttf",
+        "sourceSha256": "4ecab99980d9c57403f3f8bf26184095236f5745dea93c8e1e1a233076cf17c3",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "font.tasa-orbiter.license",
+      "category": "license",
+      "role": "font-license",
+      "status": "canonical",
+      "priority": 1,
+      "path": "assets/fonts/tasa-orbiter/OFL.txt",
+      "bytes": 4517,
+      "mediaType": "text/plain",
+      "sha256": "fd6cb2d898a9e04da0802c60f0629ed2378479a0f93c9e40e9d8f9b2fb8328f8",
+      "usage": {
+        "purpose": "License accompanying the canonical TASA Orbiter font.",
+        "useWhen": [
+          "Distributing or reviewing font licensing."
+        ],
+        "avoid": [
+          "Do not remove from redistributed font packages."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Fonts/TASA_Orbiter/OFL.txt",
+        "sourceSha256": "fd6cb2d898a9e04da0802c60f0629ed2378479a0f93c9e40e9d8f9b2fb8328f8",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "font.ibm-plex-sans.regular",
+      "category": "font",
+      "role": "body-typeface",
+      "status": "canonical",
+      "priority": 1,
+      "path": "assets/fonts/ibm-plex-sans/IBMPlexSans-Regular.otf",
+      "bytes": 69172,
+      "mediaType": "font/otf",
+      "sha256": "70033412bdf8ba3091009c3db6b2a1ebc193686ae919b13850698b0d553ad940",
+      "usage": {
+        "purpose": "IBM Plex Sans Regular for body and interface text.",
+        "useWhen": [
+          "Rendering regular body, caption, or interface roles."
+        ],
+        "avoid": [
+          "Do not synthesize italics or other missing styles."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-Regular.otf",
+        "sourceSha256": "70033412bdf8ba3091009c3db6b2a1ebc193686ae919b13850698b0d553ad940",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "font.ibm-plex-sans.medium",
+      "category": "font",
+      "role": "body-typeface",
+      "status": "canonical",
+      "priority": 2,
+      "path": "assets/fonts/ibm-plex-sans/IBMPlexSans-Medium.otf",
+      "bytes": 71860,
+      "mediaType": "font/otf",
+      "sha256": "1b541317f9d8d2b28d78527cc386743d3fac3ce4f1010e6f822b9aae8d6412e4",
+      "usage": {
+        "purpose": "IBM Plex Sans Medium for emphasized interface text.",
+        "useWhen": [
+          "Rendering approved medium-weight interface roles."
+        ],
+        "avoid": [
+          "Do not synthesize unavailable styles."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-Medium.otf",
+        "sourceSha256": "1b541317f9d8d2b28d78527cc386743d3fac3ce4f1010e6f822b9aae8d6412e4",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "font.ibm-plex-sans.semibold",
+      "category": "font",
+      "role": "body-typeface",
+      "status": "canonical",
+      "priority": 3,
+      "path": "assets/fonts/ibm-plex-sans/IBMPlexSans-SemiBold.otf",
+      "bytes": 71676,
+      "mediaType": "font/otf",
+      "sha256": "a3d75317c326891c4503c2f83090ff51f27105b92a10a19f9b266434e2e3dd3b",
+      "usage": {
+        "purpose": "IBM Plex Sans SemiBold for strong interface emphasis.",
+        "useWhen": [
+          "Rendering approved semibold interface roles."
+        ],
+        "avoid": [
+          "Do not synthesize unavailable styles."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-SemiBold.otf",
+        "sourceSha256": "a3d75317c326891c4503c2f83090ff51f27105b92a10a19f9b266434e2e3dd3b",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "font.ibm-plex-sans.bold",
+      "category": "font",
+      "role": "body-typeface",
+      "status": "canonical",
+      "priority": 4,
+      "path": "assets/fonts/ibm-plex-sans/IBMPlexSans-Bold.otf",
+      "bytes": 70704,
+      "mediaType": "font/otf",
+      "sha256": "f378d9fdc4ab8b173c53cf102100f9a81ede17a4da11209a73ea8859f4b5aa21",
+      "usage": {
+        "purpose": "IBM Plex Sans Bold for strong body-copy emphasis.",
+        "useWhen": [
+          "Rendering approved bold body or interface roles."
+        ],
+        "avoid": [
+          "Do not synthesize unavailable styles."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-Bold.otf",
+        "sourceSha256": "f378d9fdc4ab8b173c53cf102100f9a81ede17a4da11209a73ea8859f4b5aa21",
+        "sourceIncludedInPublicRepo": false
+      }
+    },
+    {
+      "id": "font.ibm-plex-sans.license",
+      "category": "license",
+      "role": "font-license",
+      "status": "canonical",
+      "priority": 1,
+      "path": "assets/fonts/ibm-plex-sans/license.txt",
+      "bytes": 4360,
+      "mediaType": "text/plain",
+      "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+      "usage": {
+        "purpose": "License accompanying the canonical IBM Plex Sans fonts.",
+        "useWhen": [
+          "Distributing or reviewing font licensing."
+        ],
+        "avoid": [
+          "Do not remove from redistributed font packages."
+        ]
+      },
+      "provenance": {
+        "kind": "checksum-matched-private-source-inventory",
+        "sourcePath": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/license.txt",
+        "sourceSha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+        "sourceIncludedInPublicRepo": false
+      }
+    }
+  ],
+  "archivalExclusions": [
+    {
+      "sourcePathPrefix": "source/official-2025/Brand Identity/Logos/Anything, Anytime, Anywhere/",
+      "classification": "archival-only",
+      "reason": "The tagline is not part of the definitive current system."
+    },
+    {
+      "sourcePathPrefix": "source/official-2025/Brand Identity/Logos/Powered By Logo/",
+      "classification": "archival-only",
+      "reason": "Superseded by the BIGGER Powered by Senpex official-final family."
+    },
+    {
+      "sourcePath": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo).zip",
+      "classification": "archival-container",
+      "reason": "The extracted, checksum-verified SVG family supplies the canonical production assets."
+    }
+  ],
+  "publicRepositoryExclusions": [
+    {
+      "pathPrefix": "examples/reference/",
+      "classification": "excluded-unclear-redistribution-rights",
+      "reason": "Application-reference PNGs are not canonical public assets and must not be distributed through this manifest."
+    }
+  ]
+}

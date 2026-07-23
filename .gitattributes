@@ -1,0 +1,5 @@
+assets/fonts/tasa-orbiter/OFL.txt -diff -text
+assets/fonts/ibm-plex-sans/license.txt -diff -text
+*.otf binary
+*.ttf binary
+*.mp4 binary
