@@ -1,10 +1,8 @@
 :root {
   color-scheme: light;
 
-  /* Official eight-color palette */
+  /* Official six-color palette */
   --pckup-color-brand-orange: #F14108;
-  --pckup-color-brand-green: #084D53;
-  --pckup-color-brand-red: #731818;
   --pckup-color-brand-creme: #EFECD9;
   --pckup-color-brand-orange-light: #F78129;
   --pckup-color-brand-black: #2D2D2D;
@@ -52,11 +50,11 @@
   --pckup-color-focus-inner: var(--pckup-color-digital-white);
   --pckup-color-focus-outer: var(--pckup-color-brand-black);
 
-  --pckup-color-status-success-background: var(--pckup-color-brand-green);
+  --pckup-color-status-success-background: var(--pckup-color-brand-black);
   --pckup-color-status-success-foreground: var(--pckup-color-digital-white);
   --pckup-color-status-warning-background: var(--pckup-color-brand-orange-light);
   --pckup-color-status-warning-foreground: var(--pckup-color-brand-black);
-  --pckup-color-status-danger-background: var(--pckup-color-brand-red);
+  --pckup-color-status-danger-background: var(--pckup-color-digital-action-orange);
   --pckup-color-status-danger-foreground: var(--pckup-color-digital-white);
   --pckup-color-status-information-background: var(--pckup-color-digital-information);
   --pckup-color-status-information-foreground: var(--pckup-color-digital-white);

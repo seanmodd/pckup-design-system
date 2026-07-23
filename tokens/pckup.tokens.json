@@ -7,7 +7,7 @@
       "taglineCanonical": false
     },
     "com.pckup.canonical": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "colorProfile": "srgb",
       "baseSpacingPx": 4
     }
@@ -16,7 +16,7 @@
     "primitive": {
       "brand": {
         "$type": "color",
-        "$description": "The complete official Pckup eight-color palette.",
+        "$description": "The complete official Pckup six-color palette.",
         "orange": {
           "$value": {
             "colorSpace": "srgb",
@@ -27,30 +27,6 @@
             ],
             "alpha": 1,
             "hex": "#f14108"
-          }
-        },
-        "green": {
-          "$value": {
-            "colorSpace": "srgb",
-            "components": [
-              0.031373,
-              0.301961,
-              0.32549
-            ],
-            "alpha": 1,
-            "hex": "#084d53"
-          }
-        },
-        "red": {
-          "$value": {
-            "colorSpace": "srgb",
-            "components": [
-              0.45098,
-              0.094118,
-              0.094118
-            ],
-            "alpha": 1,
-            "hex": "#731818"
           }
         },
         "creme": {
@@ -304,7 +280,7 @@
       },
       "status": {
         "success-background": {
-          "$value": "{color.primitive.brand.green}"
+          "$value": "{color.primitive.brand.black}"
         },
         "success-foreground": {
           "$value": "{color.primitive.digital.white}"
@@ -316,7 +292,7 @@
           "$value": "{color.primitive.brand.black}"
         },
         "danger-background": {
-          "$value": "{color.primitive.brand.red}"
+          "$value": "{color.primitive.digital.action-orange}"
         },
         "danger-foreground": {
           "$value": "{color.primitive.digital.white}"

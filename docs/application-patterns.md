@@ -10,7 +10,7 @@
 6. Evidence: customer outcome, operational metric, or capability.
 7. Clear product explanation and next step.
 
-Use Green, Black, Creme, or Light Grey for large surfaces. Orange is a focused
+Use Black, Creme, Light Grey, or White for large surfaces. Orange is a focused
 signal.
 
 ## Product shell

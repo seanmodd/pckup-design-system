@@ -35,7 +35,7 @@ immutable evidence and is not edited to resolve inconsistencies.
 ## Source resolution
 
 Canonical rules correct obvious source errors while preserving the original
-files. Examples include the Deep Red RGB transcription, contradictory summary
-type labels, unrelated placeholder copy, and legacy brand references in
-strategy material. The corrected values in tokens and the complete
-specification control implementation.
+files. Examples include contradictory summary type labels, unrelated
+placeholder copy, and legacy brand references in strategy material. The
+corrected values in tokens and the complete specification control
+implementation.

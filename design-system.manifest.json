@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/design-system-manifest.schema.json",
   "name": "Pckup Design System",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "canonical",
   "description": "The definitive brand and product design system for Pckup, powered by Senpex.",
   "primarySignature": {

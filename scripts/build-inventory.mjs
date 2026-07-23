@@ -17,6 +17,13 @@ const historicalSourceRoot = "source/official-2025";
 const externalSourceRoot = process.env.PCKUP_SOURCE_DIR
   ? path.resolve(process.env.PCKUP_SOURCE_DIR)
   : null;
+const expectedPrivateSourceRecordCount = 273;
+const withdrawnPrivateSourceChecksums = new Set([
+  "52d210da0bd6be54fcf0c95bf0cfd969c2ddb6134ad24295a5bb005a0cf096c0",
+  "e46a61d81d35ab27d8a2450a64d3ceac6d8b2f728fbb33f75ccd3608c2648207",
+  "7853f0c332ed28ca851ccd97260b5da151907b317a3a82a068ce3f77bb6b8e4d",
+  "2f9d7e5e1b32aac717a9653d20a098852b05761dae8505a5d2e9558dfb87e445",
+]);
 const sourceInventoryPath = path.join(
   repositoryRoot,
   "source",
@@ -208,22 +215,6 @@ const assetDefinitions = [
     },
   },
   {
-    id: "icon.tile.green",
-    category: "icon",
-    role: "icon-tile-variant",
-    priority: 4,
-    path: "assets/logos/pckup-icon-green.svg",
-    sourcePath:
-      "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Green.svg",
-    usage: {
-      purpose: "Special-use green self-contained icon tile.",
-      useWhen: ["Brand approval specifically calls for the green treatment."],
-      avoid: [
-        "Do not treat the green as a general-purpose core palette token.",
-      ],
-    },
-  },
-  {
     id: "motif.four-corners",
     category: "motif",
     role: "decorative-brand-device",
@@ -388,6 +379,9 @@ async function walkFiles(directory) {
   const files = [];
 
   for (const entry of entries) {
+    if (entry.name === ".DS_Store") {
+      continue;
+    }
     const absolutePath = path.join(directory, entry.name);
     if (entry.isDirectory()) {
       files.push(...(await walkFiles(absolutePath)));
@@ -446,8 +440,12 @@ async function buildSourceInventory(sourceDirectory) {
       .split(path.sep)
       .join("/");
     const recordedPath = `${historicalSourceRoot}/${sourceRelativePath}`;
+    const record = await describeFile(file, recordedPath);
+    if (withdrawnPrivateSourceChecksums.has(record.sha256)) {
+      continue;
+    }
     records.push({
-      ...(await describeFile(file, recordedPath)),
+      ...record,
       includedInPublicRepo: false,
     });
   }
@@ -463,6 +461,11 @@ async function buildSourceInventory(sourceDirectory) {
     !indexedPaths.has(brandStrategyPath)
   ) {
     throw new Error("Both required official PDFs must be present.");
+  }
+  if (records.length !== expectedPrivateSourceRecordCount) {
+    throw new Error(
+      `Expected ${expectedPrivateSourceRecordCount} public provenance records after withdrawn variants were omitted; found ${records.length}.`,
+    );
   }
 
   return {
@@ -497,6 +500,14 @@ async function loadCheckedInSourceInventory() {
   ) {
     throw new Error(
       "The checked-in source inventory must mark the private source and every file includedInPublicRepo: false.",
+    );
+  }
+  if (
+    inventory.summary.fileCount !== expectedPrivateSourceRecordCount ||
+    inventory.files.length !== expectedPrivateSourceRecordCount
+  ) {
+    throw new Error(
+      `The checked-in source inventory must contain ${expectedPrivateSourceRecordCount} records after withdrawn variants are omitted.`,
     );
   }
 

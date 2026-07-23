@@ -394,7 +394,7 @@ h4 {
 }
 
 .pckup-field__error {
-  color: var(--pckup-color-brand-red);
+  color: var(--pckup-color-status-danger-background);
   font-weight: var(--pckup-font-weight-medium);
 }
 
@@ -420,7 +420,7 @@ h4 {
 
 .pckup-field__input[aria-invalid="true"] {
   border-width: 2px;
-  border-color: var(--pckup-color-brand-red);
+  border-color: var(--pckup-color-status-danger-background);
 }
 
 .top-nav {
@@ -463,7 +463,7 @@ h4 {
   position: relative;
   overflow: hidden;
   color: var(--pckup-color-text-inverse);
-  background: var(--pckup-color-brand-green);
+  background: var(--pckup-color-brand-black);
 }
 
 .hero::before,
@@ -640,7 +640,7 @@ h4 {
   border: 3px solid var(--pckup-color-surface-canvas);
   border-radius: var(--pckup-radius-pill);
   color: var(--pckup-color-text-inverse);
-  background: var(--pckup-color-brand-green);
+  background: var(--pckup-color-brand-black);
   box-shadow: 0 0.25rem 1rem
     color-mix(in srgb, var(--pckup-color-brand-black) 22%, transparent);
 }
@@ -681,7 +681,7 @@ h4 {
   place-items: center;
   border-radius: var(--pckup-radius-pill);
   color: var(--pckup-color-text-inverse);
-  background: var(--pckup-color-brand-green);
+  background: var(--pckup-color-brand-black);
 }
 
 .route-summary__icon svg {
@@ -728,7 +728,7 @@ h4 {
 
 .swatch-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: var(--pckup-space-4);
   margin-bottom: var(--pckup-space-12);
 }
@@ -789,7 +789,7 @@ h4 {
 
 .type-card--body {
   color: var(--pckup-color-text-inverse);
-  background: var(--pckup-color-brand-green);
+  background: var(--pckup-color-brand-black);
 }
 
 .type-card--body .eyebrow {
@@ -867,7 +867,7 @@ h4 {
 
 .signature-panel--dark {
   color: var(--pckup-color-text-inverse);
-  background: var(--pckup-color-brand-green);
+  background: var(--pckup-color-brand-black);
 }
 
 .signature-panel--dark span {
@@ -963,7 +963,7 @@ h4 {
   border: 0;
   border-radius: var(--pckup-radius-pill);
   color: var(--pckup-color-text-inverse);
-  background: var(--pckup-color-brand-green);
+  background: var(--pckup-color-brand-black);
   cursor: pointer;
   font-weight: var(--pckup-font-weight-semi-bold);
 }
@@ -994,7 +994,7 @@ h4 {
 
 .dashboard__sidebar a[aria-current="page"] {
   color: var(--pckup-color-text-inverse);
-  background: var(--pckup-color-brand-green);
+  background: var(--pckup-color-brand-black);
 }
 
 .dashboard__content {
@@ -1118,9 +1118,9 @@ h4 {
 }
 
 .tracking-timeline__step--complete .tracking-timeline__marker {
-  border-color: var(--pckup-color-brand-green);
+  border-color: var(--pckup-color-brand-black);
   color: var(--pckup-color-text-inverse);
-  background: var(--pckup-color-brand-green);
+  background: var(--pckup-color-brand-black);
 }
 
 .tracking-timeline__step--current .tracking-timeline__marker {
@@ -1165,7 +1165,7 @@ h4 {
 .footer {
   padding-block: var(--pckup-space-12);
   color: var(--pckup-color-text-inverse);
-  background: var(--pckup-color-brand-green);
+  background: var(--pckup-color-brand-black);
 }
 
 .footer__grid {

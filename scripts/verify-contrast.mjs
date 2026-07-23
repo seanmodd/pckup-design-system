@@ -234,6 +234,50 @@ requireContrast(
 
 const failures = [];
 
+const expectedStatusPairs = [
+  {
+    name: "success",
+    foreground: "#FFFFFF",
+    background: "#2D2D2D"
+  },
+  {
+    name: "warning",
+    foreground: "#2D2D2D",
+    background: "#F78129"
+  },
+  {
+    name: "danger",
+    foreground: "#FFFFFF",
+    background: "#B12D00"
+  },
+  {
+    name: "information",
+    foreground: "#FFFFFF",
+    background: "#175CD3"
+  }
+];
+
+for (const expected of expectedStatusPairs) {
+  const foreground = resolveHex(
+    `color.semantic.status.${expected.name}-foreground`,
+    tokenMap
+  );
+  const background = resolveHex(
+    `color.semantic.status.${expected.name}-background`,
+    tokenMap
+  );
+
+  if (
+    foreground !== expected.foreground ||
+    background !== expected.background
+  ) {
+    failures.push(
+      `${expected.name} status must be ${expected.foreground} on ` +
+        `${expected.background}, found ${foreground} on ${background}`
+    );
+  }
+}
+
 for (const check of checks) {
   try {
     const foreground = resolveHex(check.foregroundPath, tokenMap);

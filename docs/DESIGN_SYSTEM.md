@@ -1,6 +1,6 @@
 # Pckup Design System
 
-Version 1.0.0 · Canonical specification · 23 July 2026
+Version 1.1.0 · Canonical specification · 23 July 2026
 
 This specification unifies the complete Pckup 2025 rebrand package, the Pckup
 brand strategy, and the implementation rules required for accessible marketing,
@@ -68,7 +68,7 @@ navigation, small physical marks, and tightly constrained partner grids.
 | Surface | Asset |
 | --- | --- |
 | White, Creme, Light Grey, Stone | `pckup-powered-by-senpex.svg` |
-| Green, Deep Red, Black, dark photo | `pckup-powered-by-senpex-reverse.svg` |
+| Black, dark photo | `pckup-powered-by-senpex-reverse.svg` |
 | One-color dark production | `pckup-powered-by-senpex-monochrome-dark.svg` |
 | One-color light production | `pckup-powered-by-senpex-monochrome-light.svg` |
 | Special one-color orange production | `pckup-powered-by-senpex-orange.svg` |
@@ -107,8 +107,6 @@ Never:
 | Token | Hex | RGB | Role |
 | --- | --- | --- | --- |
 | Orange | `#F14108` | 241, 65, 8 | Energy, recognition, accents |
-| Green | `#084D53` | 8, 77, 83 | Trust, depth, hero surfaces |
-| Deep Red | `#731818` | 115, 24, 24 | Depth, editorial emphasis |
 | Creme | `#EFECD9` | 239, 236, 217 | Warm background |
 | Light Orange | `#F78129` | 247, 129, 41 | Secondary accent |
 | Black | `#2D2D2D` | 45, 45, 45 | Primary text and dark marks |
@@ -122,13 +120,13 @@ functional colors and interaction states are defined in
 ### Color behavior
 
 - Orange is the recognition accent, not the default body-text color.
-- Green is the preferred strong digital surface because white text reaches
+- Black is the preferred strong digital surface because white text reaches
   accessible contrast.
 - White on Orange and Pckup Black on Orange do not meet the 4.5:1 normal-text
   requirement. Use Ink `#111111` on Orange, or use the semantic action tokens
   that pair an accessible dark-orange surface with white.
-- Use Deep Red for branded depth; use the semantic danger token for system
-  errors.
+- Use the semantic danger token for system errors and pair it with an icon and
+  direct recovery copy.
 - Functional status always includes an icon, label, or message in addition to
   color.
 - Use semantic variables in code. Primitive colors are for token composition,
@@ -213,8 +211,8 @@ delivery behavior.
 - Show a clear subject and purposeful action.
 - Leave intentional negative space for typography.
 - Preserve natural color; keep Orange as a deliberate accent.
-- Apply a Green-to-transparent or Black-to-transparent overlay when white type
-  needs a stable photo surface.
+- Apply a Black-to-transparent overlay when white type needs a stable photo
+  surface.
 - Never place copy over a busy focal area.
 - Write concise alt text describing the image’s purpose and essential action.
 - Decorative imagery uses empty alt text.
@@ -324,7 +322,7 @@ Accessibility is part of component completion, not a later review phase.
 
 ### Marketing
 
-Use bold TASA headlines, focused messages, strong Green or neutral surfaces,
+Use bold TASA headlines, focused messages, strong Black or neutral surfaces,
 selective Orange emphasis, authentic delivery photography, and one clear
 primary action. The Powered by Senpex signature is prominent in header and
 footer identity.
@@ -384,7 +382,7 @@ must serve a reusable role and be reflected in the canonical token contract.
 
 Both supplied PDFs and every provided logo, typeface, motion file, application
 example, working file, and export remain intact in controlled private storage.
-See `source/inventory.json` for the complete 277-file checksum catalog. Approved
+See `source/inventory.json` for the 273-file public checksum catalog. Approved
 public derivatives live under `assets/`. The canonical layer preserves every
 original design rule while resolving implementation ambiguity and adding the
 complete digital system above.

@@ -18,13 +18,11 @@ must consume semantic or component variables rather than primitive colors.
 
 ## Official palette
 
-The official palette contains exactly these eight brand colors:
+The official palette contains exactly these six brand colors:
 
 | Token | Hex |
 |---|---|
 | `color.primitive.brand.orange` | `#F14108` |
-| `color.primitive.brand.green` | `#084D53` |
-| `color.primitive.brand.red` | `#731818` |
 | `color.primitive.brand.creme` | `#EFECD9` |
 | `color.primitive.brand.orange-light` | `#F78129` |
 | `color.primitive.brand.black` | `#2D2D2D` |
@@ -54,9 +52,9 @@ Verified key pairs:
 | `#111111` | `#F14108` | 4.945365:1 |
 | `#FFFFFF` | `#B12D00` | 6.471940:1 |
 | `#FFFFFF` | `#922500` | 8.444501:1 |
-| `#FFFFFF` | `#084D53` | 9.559436:1 |
+| `#FFFFFF` | `#2D2D2D` | 13.772077:1 |
 | `#2D2D2D` | `#F78129` | 5.329763:1 |
-| `#FFFFFF` | `#731818` | 11.213093:1 |
+| `#FFFFFF` | `#B12D00` | 6.471940:1 |
 | `#FFFFFF` | `#175CD3` | 5.986454:1 |
 
 ## Typography

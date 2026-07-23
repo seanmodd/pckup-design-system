@@ -10,8 +10,6 @@ import {
 
 const swatches = [
   { name: "Orange", token: "--pckup-color-brand-orange", value: "#F14108" },
-  { name: "Green", token: "--pckup-color-brand-green", value: "#084D53" },
-  { name: "Deep Red", token: "--pckup-color-brand-red", value: "#731818" },
   { name: "Creme", token: "--pckup-color-brand-creme", value: "#EFECD9" },
   {
     name: "Light Orange",

@@ -112,8 +112,8 @@ if (assets) {
 }
 
 if (inventory) {
-  if (inventory.summary?.fileCount !== 277) {
-    errors.push("Private source inventory must retain all 277 source records.");
+  if (inventory.summary?.fileCount !== 273) {
+    errors.push("Public source inventory must retain all 273 approved provenance records.");
   }
   const sourceFiles = inventory.files ?? [];
   if (sourceFiles.some((file) => file.includedInPublicRepo !== false)) {

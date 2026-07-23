@@ -26,7 +26,7 @@ Use the same outer exclusion zone for partnership layouts and photo placement.
 ## Background selection
 
 - Full color: White, Creme, Light Grey, Stone.
-- Reverse: Green, Deep Red, Black, or darkened photography.
+- Reverse: Black or sufficiently darkened photography.
 - Monochrome dark: one-color light-surface production.
 - Monochrome light: one-color dark-surface production.
 - All Orange: controlled specialty production only.
