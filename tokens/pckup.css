@@ -1,0 +1,245 @@
+:root {
+  color-scheme: light;
+
+  /* Official eight-color palette */
+  --pckup-color-brand-orange: #F14108;
+  --pckup-color-brand-green: #084D53;
+  --pckup-color-brand-red: #731818;
+  --pckup-color-brand-creme: #EFECD9;
+  --pckup-color-brand-orange-light: #F78129;
+  --pckup-color-brand-black: #2D2D2D;
+  --pckup-color-brand-light-grey: #F6F6F6;
+  --pckup-color-brand-stone: #EDEDED;
+
+  /* Accessible digital companions */
+  --pckup-color-digital-white: #FFFFFF;
+  --pckup-color-digital-ink-on-orange: #111111;
+  --pckup-color-digital-text-secondary: #5F5F5F;
+  --pckup-color-digital-text-muted: #676767;
+  --pckup-color-digital-border-control: #767676;
+  --pckup-color-digital-action-orange: #B12D00;
+  --pckup-color-digital-action-orange-deep: #922500;
+  --pckup-color-digital-information: #175CD3;
+
+  /* Semantic color */
+  --pckup-color-text-primary: var(--pckup-color-brand-black);
+  --pckup-color-text-secondary: var(--pckup-color-digital-text-secondary);
+  --pckup-color-text-muted: var(--pckup-color-digital-text-muted);
+  --pckup-color-text-inverse: var(--pckup-color-digital-white);
+  --pckup-color-text-on-brand: var(--pckup-color-digital-ink-on-orange);
+  --pckup-color-text-link: var(--pckup-color-digital-action-orange);
+  --pckup-color-text-link-hover: var(--pckup-color-digital-action-orange-deep);
+
+  --pckup-color-surface-canvas: var(--pckup-color-digital-white);
+  --pckup-color-surface-subtle: var(--pckup-color-brand-light-grey);
+  --pckup-color-surface-warm: var(--pckup-color-brand-creme);
+  --pckup-color-surface-muted: var(--pckup-color-brand-stone);
+  --pckup-color-surface-brand: var(--pckup-color-brand-orange);
+  --pckup-color-surface-accent: var(--pckup-color-brand-orange-light);
+  --pckup-color-surface-inverse: var(--pckup-color-brand-black);
+
+  --pckup-color-border-default: var(--pckup-color-digital-border-control);
+  --pckup-color-border-strong: var(--pckup-color-brand-black);
+
+  --pckup-color-action-primary-background: var(--pckup-color-digital-action-orange);
+  --pckup-color-action-primary-background-hover: var(--pckup-color-digital-action-orange-deep);
+  --pckup-color-action-primary-background-pressed: var(--pckup-color-digital-action-orange-deep);
+  --pckup-color-action-primary-foreground: var(--pckup-color-digital-white);
+  --pckup-color-action-secondary-background: var(--pckup-color-digital-white);
+  --pckup-color-action-secondary-foreground: var(--pckup-color-brand-black);
+  --pckup-color-action-secondary-border: var(--pckup-color-brand-black);
+
+  --pckup-color-focus-inner: var(--pckup-color-digital-white);
+  --pckup-color-focus-outer: var(--pckup-color-brand-black);
+
+  --pckup-color-status-success-background: var(--pckup-color-brand-green);
+  --pckup-color-status-success-foreground: var(--pckup-color-digital-white);
+  --pckup-color-status-warning-background: var(--pckup-color-brand-orange-light);
+  --pckup-color-status-warning-foreground: var(--pckup-color-brand-black);
+  --pckup-color-status-danger-background: var(--pckup-color-brand-red);
+  --pckup-color-status-danger-foreground: var(--pckup-color-digital-white);
+  --pckup-color-status-information-background: var(--pckup-color-digital-information);
+  --pckup-color-status-information-foreground: var(--pckup-color-digital-white);
+
+  /* Font primitives */
+  --pckup-font-family-display: "TASA Orbiter", Arial, sans-serif;
+  --pckup-font-family-body: "IBM Plex Sans", Arial, sans-serif;
+  --pckup-font-weight-regular: 400;
+  --pckup-font-weight-medium: 500;
+  --pckup-font-weight-semi-bold: 600;
+  --pckup-font-weight-bold: 700;
+  --pckup-font-weight-extra-bold: 800;
+
+  --pckup-font-size-caption: 0.875rem;
+  --pckup-font-size-body: 1rem;
+  --pckup-font-size-body-large: 1.125rem;
+  --pckup-font-size-heading-4: 1.25rem;
+  --pckup-font-size-heading-3: 1.5rem;
+  --pckup-font-size-heading-2-min: 1.75rem;
+  --pckup-font-size-heading-2-max: 2.25rem;
+  --pckup-font-size-heading-1-min: 2rem;
+  --pckup-font-size-heading-1-max: 3rem;
+  --pckup-font-size-display-l-min: 2.5rem;
+  --pckup-font-size-display-l-max: 4rem;
+  --pckup-font-size-display-xl-min: 3rem;
+  --pckup-font-size-display-xl-max: 5.5rem;
+  --pckup-font-size-stat-min: 2.5rem;
+  --pckup-font-size-stat-max: 4.5rem;
+
+  /* Typography roles */
+  --pckup-type-eyebrow-family: var(--pckup-font-family-body);
+  --pckup-type-eyebrow-size: var(--pckup-font-size-caption);
+  --pckup-type-eyebrow-weight: var(--pckup-font-weight-medium);
+  --pckup-type-eyebrow-line-height: 1.1;
+
+  --pckup-type-hero-family: var(--pckup-font-family-display);
+  --pckup-type-hero-size: clamp(3rem, 7vw, 5.5rem);
+  --pckup-type-hero-weight: var(--pckup-font-weight-bold);
+  --pckup-type-hero-line-height: 1.05;
+  --pckup-type-hero-letter-spacing: -0.02em;
+
+  --pckup-type-display-l-family: var(--pckup-font-family-display);
+  --pckup-type-display-l-size: clamp(2.5rem, 5vw, 4rem);
+  --pckup-type-display-l-weight: var(--pckup-font-weight-bold);
+  --pckup-type-display-l-line-height: 1.05;
+  --pckup-type-display-l-letter-spacing: -0.02em;
+
+  --pckup-type-heading-1-family: var(--pckup-font-family-display);
+  --pckup-type-heading-1-size: clamp(2rem, 4vw, 3rem);
+  --pckup-type-heading-1-weight: var(--pckup-font-weight-bold);
+  --pckup-type-heading-1-line-height: 1.05;
+  --pckup-type-heading-1-letter-spacing: -0.02em;
+
+  --pckup-type-heading-2-family: var(--pckup-font-family-display);
+  --pckup-type-heading-2-size: clamp(1.75rem, 3vw, 2.25rem);
+  --pckup-type-heading-2-weight: var(--pckup-font-weight-medium);
+  --pckup-type-heading-2-line-height: 1.1;
+  --pckup-type-heading-2-letter-spacing: -0.02em;
+
+  --pckup-type-heading-3-family: var(--pckup-font-family-display);
+  --pckup-type-heading-3-size: var(--pckup-font-size-heading-3);
+  --pckup-type-heading-3-weight: var(--pckup-font-weight-medium);
+  --pckup-type-heading-3-line-height: 1.15;
+
+  --pckup-type-heading-4-family: var(--pckup-font-family-body);
+  --pckup-type-heading-4-size: var(--pckup-font-size-heading-4);
+  --pckup-type-heading-4-weight: var(--pckup-font-weight-bold);
+  --pckup-type-heading-4-line-height: 1.2;
+
+  --pckup-type-body-family: var(--pckup-font-family-body);
+  --pckup-type-body-size: var(--pckup-font-size-body);
+  --pckup-type-body-weight: var(--pckup-font-weight-regular);
+  --pckup-type-body-line-height: 1.2;
+  --pckup-type-body-reading-line-height: 1.5;
+
+  --pckup-type-body-large-family: var(--pckup-font-family-body);
+  --pckup-type-body-large-size: var(--pckup-font-size-body-large);
+  --pckup-type-body-large-weight: var(--pckup-font-weight-regular);
+  --pckup-type-body-large-line-height: 1.5;
+
+  --pckup-type-ui-label-family: var(--pckup-font-family-body);
+  --pckup-type-ui-label-size: var(--pckup-font-size-caption);
+  --pckup-type-ui-label-weight: var(--pckup-font-weight-medium);
+  --pckup-type-ui-label-line-height: 1.25;
+
+  --pckup-type-cta-family: var(--pckup-font-family-display);
+  --pckup-type-cta-size: var(--pckup-font-size-body);
+  --pckup-type-cta-weight: var(--pckup-font-weight-semi-bold);
+  --pckup-type-cta-line-height: 1.25;
+
+  --pckup-type-caption-family: var(--pckup-font-family-body);
+  --pckup-type-caption-size: var(--pckup-font-size-caption);
+  --pckup-type-caption-weight: var(--pckup-font-weight-regular);
+  --pckup-type-caption-line-height: 1.25;
+  --pckup-type-caption-digital-line-height: 1.4;
+
+  --pckup-type-stat-family: var(--pckup-font-family-display);
+  --pckup-type-stat-size: clamp(2.5rem, 6vw, 4.5rem);
+  --pckup-type-stat-weight: var(--pckup-font-weight-bold);
+  --pckup-type-stat-line-height: 0.85;
+
+  /* Four-pixel spacing */
+  --pckup-space-0: 0;
+  --pckup-space-1: 0.25rem;
+  --pckup-space-2: 0.5rem;
+  --pckup-space-3: 0.75rem;
+  --pckup-space-4: 1rem;
+  --pckup-space-6: 1.5rem;
+  --pckup-space-8: 2rem;
+  --pckup-space-12: 3rem;
+  --pckup-space-16: 4rem;
+  --pckup-space-24: 6rem;
+
+  /* Shape */
+  --pckup-radius-small: 0.25rem;
+  --pckup-radius-control: 0.5rem;
+  --pckup-radius-card: 0.75rem;
+  --pckup-radius-panel: 1rem;
+  --pckup-radius-pill: 999px;
+
+  /* Responsive layout */
+  --pckup-breakpoint-small: 30rem;
+  --pckup-breakpoint-tablet: 48rem;
+  --pckup-breakpoint-desktop: 64rem;
+  --pckup-breakpoint-wide: 80rem;
+  --pckup-breakpoint-extra-wide: 96rem;
+  --pckup-grid-columns-mobile: 4;
+  --pckup-grid-columns-tablet: 8;
+  --pckup-grid-columns-desktop: 12;
+  --pckup-grid-gutter-mobile: 1rem;
+  --pckup-grid-gutter-tablet: 1.5rem;
+  --pckup-grid-gutter-desktop: 2rem;
+  --pckup-grid-gap-mobile: 1rem;
+  --pckup-grid-gap-tablet: 1.5rem;
+  --pckup-grid-gap-desktop: 1.5rem;
+  --pckup-grid-max-width: 80rem;
+
+  /* Motion */
+  --pckup-motion-duration-none: 0ms;
+  --pckup-motion-duration-micro: 100ms;
+  --pckup-motion-duration-fast: 160ms;
+  --pckup-motion-duration-standard: 200ms;
+  --pckup-motion-duration-panel: 300ms;
+  --pckup-motion-duration-expressive: 500ms;
+  --pckup-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --pckup-motion-easing-exit: cubic-bezier(0.4, 0, 1, 1);
+  --pckup-motion-easing-linear: linear;
+
+  /* Identity and interaction size */
+  --pckup-size-target-minimum: 2.75rem;
+  --pckup-size-logo-symbol-minimum: 2rem;
+  --pckup-size-logo-primary-minimum: 2.25rem;
+  --pckup-focus-ring-inner-width: 2px;
+  --pckup-focus-ring-outer-width: 2px;
+
+  /* Component aliases */
+  --pckup-button-primary-background: var(--pckup-color-action-primary-background);
+  --pckup-button-primary-background-hover: var(--pckup-color-action-primary-background-hover);
+  --pckup-button-primary-foreground: var(--pckup-color-action-primary-foreground);
+  --pckup-button-secondary-background: var(--pckup-color-action-secondary-background);
+  --pckup-button-secondary-foreground: var(--pckup-color-action-secondary-foreground);
+  --pckup-button-secondary-border: var(--pckup-color-action-secondary-border);
+  --pckup-button-minimum-height: var(--pckup-size-target-minimum);
+  --pckup-button-padding-inline: var(--pckup-space-4);
+  --pckup-button-padding-block: var(--pckup-space-3);
+  --pckup-button-radius: var(--pckup-radius-control);
+  --pckup-button-transition-duration: var(--pckup-motion-duration-standard);
+
+  --pckup-field-background: var(--pckup-color-surface-canvas);
+  --pckup-field-text: var(--pckup-color-text-primary);
+  --pckup-field-text-muted: var(--pckup-color-text-muted);
+  --pckup-field-border: var(--pckup-color-border-default);
+  --pckup-field-minimum-height: var(--pckup-size-target-minimum);
+  --pckup-field-padding-inline: var(--pckup-space-3);
+  --pckup-field-radius: var(--pckup-radius-control);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --pckup-motion-duration-micro: 0ms;
+    --pckup-motion-duration-fast: 0ms;
+    --pckup-motion-duration-standard: 0ms;
+    --pckup-motion-duration-panel: 0ms;
+    --pckup-motion-duration-expressive: 0ms;
+  }
+}

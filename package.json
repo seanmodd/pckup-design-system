@@ -1,0 +1,31 @@
+{
+  "name": "@pckup/design-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "validate:tokens": "node scripts/validate-tokens.mjs",
+    "validate:contrast": "node scripts/verify-contrast.mjs",
+    "validate:system": "node scripts/validate-system.mjs",
+    "build:text": "node scripts/build-text-spec.mjs",
+    "validate": "npm run build:text && npm run validate:tokens && npm run validate:contrast && npm run validate:system && npm run build"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^4.6.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

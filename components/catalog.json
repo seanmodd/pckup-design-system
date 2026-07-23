@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0.0",
+  "system": "Pckup Design System",
+  "status": "canonical",
+  "rules": [
+    "Consume semantic tokens only.",
+    "Use native HTML semantics before ARIA.",
+    "Keep every pointer target at least 44 by 44 pixels.",
+    "Expose visible keyboard focus.",
+    "Pair status color with text and a symbol.",
+    "Honor reduced-motion preferences.",
+    "Prefer composition over new visual variants."
+  ],
+  "components": [
+    {
+      "name": "Logo",
+      "source": "src/components/Logo.tsx",
+      "purpose": "Renders only approved Pckup identity assets.",
+      "default": {
+        "variant": "powered",
+        "tone": "dark"
+      },
+      "props": {
+        "variant": ["powered", "wordmark", "icon"],
+        "tone": ["dark", "light"],
+        "decorative": "boolean"
+      },
+      "rules": [
+        "Powered is the default and must use the bigger Senpex lockup.",
+        "Wordmark and icon are compact-space fallbacks only.",
+        "Do not expose a raw color or arbitrary asset prop.",
+        "Decorative marks use empty alternative text."
+      ]
+    },
+    {
+      "name": "Button",
+      "source": "src/components/Button.tsx",
+      "purpose": "Triggers a clear user action.",
+      "default": {
+        "variant": "primary"
+      },
+      "props": {
+        "variant": ["primary", "secondary", "ghost"],
+        "leadingIcon": "ReactNode",
+        "isLoading": "boolean",
+        "disabled": "boolean"
+      },
+      "rules": [
+        "Use a verb-led visible label.",
+        "Use primary once per action group.",
+        "Keep loading and disabled states programmatically exposed.",
+        "Do not use color alone to indicate destructive impact."
+      ]
+    },
+    {
+      "name": "TextField",
+      "source": "src/components/TextField.tsx",
+      "purpose": "Collects one short text value with visible guidance and recovery.",
+      "props": {
+        "label": "required string",
+        "helpText": "string",
+        "error": "string",
+        "required": "boolean"
+      },
+      "rules": [
+        "Every field has a visible label.",
+        "Associate help and error text programmatically.",
+        "Preserve the entered value when validation fails.",
+        "Describe how to recover, not only that an error occurred."
+      ]
+    },
+    {
+      "name": "Card",
+      "source": "src/components/Card.tsx",
+      "purpose": "Groups related content on a controlled semantic surface.",
+      "default": {
+        "surface": "canvas",
+        "as": "article"
+      },
+      "props": {
+        "surface": ["canvas", "subtle", "warm", "inverse"],
+        "as": ["article", "section", "div"]
+      },
+      "rules": [
+        "Choose the semantic element that matches the content.",
+        "Do not nest cards only to create decoration.",
+        "Keep one clear information hierarchy per card."
+      ]
+    },
+    {
+      "name": "StatusBadge",
+      "source": "src/components/StatusBadge.tsx",
+      "purpose": "Provides a compact, redundant status cue.",
+      "default": {
+        "tone": "neutral"
+      },
+      "props": {
+        "tone": ["neutral", "information", "success", "warning", "danger"]
+      },
+      "rules": [
+        "Always include a meaningful visible label.",
+        "The built-in symbol supplements color.",
+        "Use system state terms from docs/content-and-voice.md."
+      ]
+    },
+    {
+      "name": "TrackingTimeline",
+      "source": "src/components/TrackingTimeline.tsx",
+      "purpose": "Shows ordered delivery progress and the current step.",
+      "props": {
+        "steps": "array of label and detail",
+        "currentStep": "zero-based number"
+      },
+      "rules": [
+        "Render as an ordered list.",
+        "Expose the active milestone with aria-current.",
+        "Keep past, current, and upcoming states distinct without color alone."
+      ]
+    },
+    {
+      "name": "TopNav",
+      "source": "src/components/TopNav.tsx",
+      "purpose": "Demonstrates primary identity, navigation, and action hierarchy.",
+      "props": {
+        "inverse": "boolean"
+      },
+      "rules": [
+        "Use the Powered by Senpex signature whenever the minimum width fits.",
+        "Give the navigation a programmatic label.",
+        "Keep the primary action reachable at every supported width."
+      ]
+    }
+  ],
+  "composedExamples": [
+    {
+      "name": "Marketing hero",
+      "source": "src/App.tsx",
+      "demonstrates": [
+        "primary signature",
+        "display typography",
+        "brand surfaces",
+        "action hierarchy",
+        "delivery visualization"
+      ]
+    },
+    {
+      "name": "Delivery dashboard",
+      "source": "src/App.tsx",
+      "demonstrates": [
+        "product shell",
+        "responsive data hierarchy",
+        "delivery status",
+        "timeline",
+        "map alternative",
+        "support action"
+      ]
+    }
+  ]
+}

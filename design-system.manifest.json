@@ -1,0 +1,51 @@
+{
+  "$schema": "./schemas/design-system-manifest.schema.json",
+  "name": "Pckup Design System",
+  "version": "1.0.0",
+  "status": "canonical",
+  "description": "The definitive brand and product design system for Pckup, powered by Senpex.",
+  "primarySignature": {
+    "id": "logo.poweredBySenpex.fullColor",
+    "path": "assets/logos/pckup-powered-by-senpex.svg",
+    "rule": "Use by default. It must be visually larger and more prominent than standalone Pckup marks."
+  },
+  "entrypoints": {
+    "agentInstructions": "CLAUDE.md",
+    "completeSpecification": "docs/DESIGN_SYSTEM.md",
+    "portableSpecification": "docs/PCKUP_DESIGN_SYSTEM.txt",
+    "tokens": "tokens/pckup.tokens.json",
+    "cssTokens": "tokens/pckup.css",
+    "assets": "assets/manifest.json",
+    "componentCatalog": "components/catalog.json",
+    "componentExports": "src/components/index.ts",
+    "showcase": "src/App.tsx",
+    "sourceInventory": "source/inventory.json",
+    "claudeDesignSetup": "CLAUDE_DESIGN_SETUP.md"
+  },
+  "focusedGuidance": {
+    "strategy": "docs/brand-strategy.md",
+    "foundations": "docs/foundations.md",
+    "logoAndAssets": "docs/logo-and-assets.md",
+    "voice": "docs/content-and-voice.md",
+    "accessibility": "docs/accessibility.md",
+    "applications": "docs/application-patterns.md",
+    "governance": "docs/governance.md"
+  },
+  "sourceArchive": {
+    "inventory": "source/inventory.json",
+    "includedInPublicRepository": false,
+    "immutable": true,
+    "pdfCount": 2,
+    "sourcePriority": "Private evidence only; canonical files resolve implementation decisions."
+  },
+  "prohibited": [
+    "Archived Anything, Anytime, Anywhere artwork",
+    "Altered or reconstructed logos",
+    "Raw brand colors in component code",
+    "Unapproved fonts",
+    "Color-only status communication",
+    "Inaccessible orange-and-white body text",
+    "Essential motion without a reduced-motion equivalent"
+  ],
+  "validationCommand": "npm run validate"
+}

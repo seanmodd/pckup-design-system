@@ -1,0 +1,1978 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceSet": "pckup-official-2025",
+  "historicalArchiveRoot": "source/official-2025",
+  "status": "external-private-provenance",
+  "includedInPublicRepo": false,
+  "storage": {
+    "classification": "external-private",
+    "repositoryCopyPermitted": false,
+    "regenerationEnvironmentVariable": "PCKUP_SOURCE_DIR"
+  },
+  "generatedBy": "scripts/build-inventory.mjs",
+  "documents": {
+    "bothOfficialPdfsPresent": true,
+    "includedInPublicRepo": false,
+    "brandGuidelines": "source/official-2025/Brand Identity/Guidelines/Pckup Brand Guidelines.pdf",
+    "brandStrategy": "source/official-2025/Brand Strategy/Pckup Brand Strategy.pdf"
+  },
+  "summary": {
+    "fileCount": 277,
+    "totalBytes": 20823601,
+    "byMediaType": {
+      "application/octet-stream": 1,
+      "application/pdf": 2,
+      "application/vnd.ms-fontobject": 32,
+      "application/zip": 1,
+      "font/otf": 16,
+      "font/ttf": 6,
+      "font/woff": 96,
+      "font/woff2": 48,
+      "image/png": 45,
+      "image/svg+xml": 18,
+      "text/plain": 10,
+      "video/mp4": 2
+    }
+  },
+  "files": [
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-Bold.otf",
+      "bytes": 70704,
+      "mediaType": "font/otf",
+      "sha256": "f378d9fdc4ab8b173c53cf102100f9a81ede17a4da11209a73ea8859f4b5aa21",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-BoldItalic.otf",
+      "bytes": 73992,
+      "mediaType": "font/otf",
+      "sha256": "df65712efaeb9b45b003ad2400f7c16d6e57165941713314182238b9f4851052",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-ExtraLight.otf",
+      "bytes": 70848,
+      "mediaType": "font/otf",
+      "sha256": "a455071e45074be8301244dfaff9ce098c919c60e262ba5da2a96085d118368c",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-ExtraLightItalic.otf",
+      "bytes": 74260,
+      "mediaType": "font/otf",
+      "sha256": "029b80ce123f43c7a192e024a564818f2eabed61d9951e8cdd851bef02bd0a6b",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-Italic.otf",
+      "bytes": 72560,
+      "mediaType": "font/otf",
+      "sha256": "93fb66082d3917b623ef6f300844bd8c8cf2179970a56f209e66315b0796e2dd",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-Light.otf",
+      "bytes": 71068,
+      "mediaType": "font/otf",
+      "sha256": "127b3b1d97eb4f706c7ad4710475cb0e40e61048ae63e1b6c995c5b8c920368c",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-LightItalic.otf",
+      "bytes": 73724,
+      "mediaType": "font/otf",
+      "sha256": "b5539b2eb9af71ca9ae34f937079a383d222c4985cd59864959a41594ef417db",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-Medium.otf",
+      "bytes": 71860,
+      "mediaType": "font/otf",
+      "sha256": "1b541317f9d8d2b28d78527cc386743d3fac3ce4f1010e6f822b9aae8d6412e4",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-MediumItalic.otf",
+      "bytes": 74712,
+      "mediaType": "font/otf",
+      "sha256": "b5f2e7f487f90ec59e3242c75ab17a5817e2fe7105464e6339465e15b4a947e8",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-Regular.otf",
+      "bytes": 69172,
+      "mediaType": "font/otf",
+      "sha256": "70033412bdf8ba3091009c3db6b2a1ebc193686ae919b13850698b0d553ad940",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-SemiBold.otf",
+      "bytes": 71676,
+      "mediaType": "font/otf",
+      "sha256": "a3d75317c326891c4503c2f83090ff51f27105b92a10a19f9b266434e2e3dd3b",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-SemiBoldItalic.otf",
+      "bytes": 75588,
+      "mediaType": "font/otf",
+      "sha256": "e10b1a8159aa639f1b5114fc20f531968bfb540cb364bc8caf98339868e8c2d6",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-Text.otf",
+      "bytes": 70728,
+      "mediaType": "font/otf",
+      "sha256": "6c56f43527002fa35e4b2482c828003b0a2d315e7e56c0833dff3c044cb5d044",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-TextItalic.otf",
+      "bytes": 74360,
+      "mediaType": "font/otf",
+      "sha256": "83d761dbba68a8d6875ddd5062c866bc92d48e2fd175c1ee9e28569acd69c649",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-Thin.otf",
+      "bytes": 68384,
+      "mediaType": "font/otf",
+      "sha256": "bba21cbf1336a046351c37f7c73f7d3395f1b9b9f6af697254eb2f291111eab7",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/IBMPlexSans-ThinItalic.otf",
+      "bytes": 71012,
+      "mediaType": "font/otf",
+      "sha256": "ef339efd3cafaf985fc677578f227d1eb8292fbe1224c7fa3c7a75bdcfcdad86",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/desktop/license.txt",
+      "bytes": 4360,
+      "mediaType": "text/plain",
+      "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Bold (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Bold.eot",
+      "bytes": 42900,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "586a9a5ebfb7f6d1e67740ea1224b7fb47f09534b7f01165b963b61713d31934",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-BoldItalic (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-BoldItalic.eot",
+      "bytes": 45344,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "3d1005c9c334d3c6ba097a002ec068d5f0cc4a5974078caff73942064b59d16d",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-ExtraLight (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-ExtraLight.eot",
+      "bytes": 45325,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "b7a5297bf4a35732ef0790e9dac2cffc34e7ec46e4990c2e65f3e5dfd126029f",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-ExtraLightItalic (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-ExtraLightItalic.eot",
+      "bytes": 48459,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "60a565cc10cac44e3d57bf7183b415c3d349e9da446a1bd82c09be97fa45f426",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Italic (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Italic.eot",
+      "bytes": 45469,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "7833db834f8e6fac912f29950734eeb813b737eba0193ec3a58dcb5a0f5ba18e",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Light (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Light.eot",
+      "bytes": 44780,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "cf098456ceff363a0fbd8eae52f0c83afdcdc69df4366552978b8ae5c9f15478",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-LightItalic (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-LightItalic.eot",
+      "bytes": 47534,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "795619482eefda050944c740d1be5a8d9729351637c3db6b05cb627441e73f36",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Medium (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Medium.eot",
+      "bytes": 44645,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "1627061c2b4a0e6ed0d9f9083aaac0cc97abcb457081e6db803ceea288806134",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-MediumItalic (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-MediumItalic.eot",
+      "bytes": 47524,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "fbbe83cd56070964599fbba2c6fd03f4b1c30465611749bbd5ed3ef9b77e01c7",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Regular (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Regular.eot",
+      "bytes": 42321,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "fb97520cd39cfef2fc79ffb8d3ac1f316ba25c6947441702c40aa69580f92026",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-SemiBold (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-SemiBold.eot",
+      "bytes": 44894,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "a22d6788c123718df2c15407fb38052327f7fb1be02093b5b0d491810cf4eee7",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-SemiBoldItalic (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-SemiBoldItalic.eot",
+      "bytes": 48028,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "af773dc17c0bca07e78d8538fd4c5f0114096291bc1509b207e8066d9755f7fb",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Text (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Text.eot",
+      "bytes": 44455,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "6655e7793b6f94ac007b3f6aa247a8684c09fd314516d1daf51a0c178ccc6ba6",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-TextItalic (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-TextItalic.eot",
+      "bytes": 47198,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e5549eaa6b0d99e42e170df12d6a9f19406c7d75bf4dd89c548d8ca710a8d35a",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Thin (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-Thin.eot",
+      "bytes": 43708,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "35378b359f74b3454edd6b324b690b29c19a970892d1dd6a7f1a7422a154e21d",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-ThinItalic (Filipe Roque's conflicted copy 2022-03-14).eot",
+      "bytes": 0,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/IBMPlexSans-ThinItalic.eot",
+      "bytes": 46832,
+      "mediaType": "application/vnd.ms-fontobject",
+      "sha256": "e2958041ea53c7d51c2ed1d30c7d3fbca1a2f8917a953b7efe71dab7ceb7a4f7",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/license (Filipe Roque's conflicted copy 2022-03-14).txt",
+      "bytes": 0,
+      "mediaType": "text/plain",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/eot/license.txt",
+      "bytes": 4360,
+      "mediaType": "text/plain",
+      "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Italic-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Italic-Latin1.woff",
+      "bytes": 23556,
+      "mediaType": "font/woff",
+      "sha256": "7ccff387b98101c309af235b3c1c4e242fbf0efe82707a7f0ed7bdf00f4843a2",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Italic-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Italic-Latin2.woff",
+      "bytes": 24756,
+      "mediaType": "font/woff",
+      "sha256": "fdc062b1d844194e540229a029400bdbfad8030848d93b47e860ecb878b718be",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Italic-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Italic-Latin3.woff",
+      "bytes": 8764,
+      "mediaType": "font/woff",
+      "sha256": "32549f8affdfb9bf7d6c4e02478e6530766c1619bdd6524830cd311ff2998180",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Italic-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Italic-Pi.woff",
+      "bytes": 11632,
+      "mediaType": "font/woff",
+      "sha256": "f52f54b3f0ccb3e920c03a4397bb49f354dd0f3186d66bb10b91ff002a968e88",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Light-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Light-Latin1.woff",
+      "bytes": 22748,
+      "mediaType": "font/woff",
+      "sha256": "a2f323163ef838baec167f2350c47c5adde2bda31b7d07aec8417de6c9f845fc",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Light-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Light-Latin2.woff",
+      "bytes": 23932,
+      "mediaType": "font/woff",
+      "sha256": "17149fc40b72bf9de18460bbefff1195547e096ee9cab36c2ad68a8d4e057c3e",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Light-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Light-Latin3.woff",
+      "bytes": 8552,
+      "mediaType": "font/woff",
+      "sha256": "6036e6d11ec6646e09eec891bddf2382889160365e1479b78b2d8162c7e0965d",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Light-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Light-Pi.woff",
+      "bytes": 11432,
+      "mediaType": "font/woff",
+      "sha256": "46cd5212893a6f76075c809ea90bfce8dca36156aaa5ca470a15631c05e72252",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-LightItalic-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-LightItalic-Latin1.woff",
+      "bytes": 24272,
+      "mediaType": "font/woff",
+      "sha256": "bf18b0de31219c044d823c6bfea2661ab5adb76bc93ca26d963654b1b3be1934",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-LightItalic-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-LightItalic-Latin2.woff",
+      "bytes": 25212,
+      "mediaType": "font/woff",
+      "sha256": "2335bd929571121c4aa460cdb9aff0e410aa1c48ed68b481a11d4ee37376a861",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-LightItalic-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-LightItalic-Latin3.woff",
+      "bytes": 8940,
+      "mediaType": "font/woff",
+      "sha256": "544d0a7d10a5de9f133976f9a47d71dc628f7ea369089804fc5f4cbd01d5e514",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-LightItalic-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-LightItalic-Pi.woff",
+      "bytes": 11988,
+      "mediaType": "font/woff",
+      "sha256": "ec94edb16fe57106fca664e6a49f5c65a02b31e30321ad28cc89744ceaab00de",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Regular-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Regular-Latin1.woff",
+      "bytes": 21744,
+      "mediaType": "font/woff",
+      "sha256": "9bdab713c82fdf9e85156bf8aa19aefd2e41ab8dbbac30fbbfbd1b910dd4d428",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Regular-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Regular-Latin2.woff",
+      "bytes": 23208,
+      "mediaType": "font/woff",
+      "sha256": "ab20d14c6ae87696cba527313e4cec1c6336b2d751cf5ede57d29aaed45495d6",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Regular-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Regular-Latin3.woff",
+      "bytes": 8280,
+      "mediaType": "font/woff",
+      "sha256": "f8db41da8a907da0a15c4b9ad8adb95c0ed6ad2f6a1ccebf41d3ae214f04bf71",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Regular-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-Regular-Pi.woff",
+      "bytes": 11268,
+      "mediaType": "font/woff",
+      "sha256": "8237a5ed57f05e3b19f4ad8b627432e039f2395d493a946f5488638e291594ff",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBold-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBold-Latin1.woff",
+      "bytes": 22716,
+      "mediaType": "font/woff",
+      "sha256": "71eeb67dae79b008461a405553b57d29ef38753dbe3e824dbf69ade5617e04c2",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBold-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBold-Latin2.woff",
+      "bytes": 23852,
+      "mediaType": "font/woff",
+      "sha256": "1c0fe252aa6895ada369ce6a50cf5749d081a287e7282c9025d783a595b604ee",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBold-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBold-Latin3.woff",
+      "bytes": 8588,
+      "mediaType": "font/woff",
+      "sha256": "ef3ec75ce2fccf391eb1e76f039cd3158ddff98e25936253e032a0e6d6c4d13a",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBold-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBold-Pi.woff",
+      "bytes": 11568,
+      "mediaType": "font/woff",
+      "sha256": "d81763057535df62c4349aa7ee6d2da009a4577adf1a6378e8975edbac6e0ff6",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBoldItalic-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBoldItalic-Latin1.woff",
+      "bytes": 24676,
+      "mediaType": "font/woff",
+      "sha256": "43ddb9b26e1613ba7f94c8bcc631fb451e90343ee81cfb6aab25ec74699e73e8",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBoldItalic-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBoldItalic-Latin2.woff",
+      "bytes": 25172,
+      "mediaType": "font/woff",
+      "sha256": "14176ece975e6c67824f8f5d2ef812a34032b82c319110ae4f9a19d6d0863ef9",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBoldItalic-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBoldItalic-Latin3.woff",
+      "bytes": 9004,
+      "mediaType": "font/woff",
+      "sha256": "d05aad67d8527c3658165ea11af8c5e2fdbb99a44f9928b7b96a470d0ea61c12",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBoldItalic-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSans-SemiBoldItalic-Pi.woff",
+      "bytes": 12092,
+      "mediaType": "font/woff",
+      "sha256": "cdb05b25f7b32f74391e54f09e9b0063fe0dbcb9662acd7b5ed3a194e9bfea34",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Italic-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Italic-Latin1.woff",
+      "bytes": 25720,
+      "mediaType": "font/woff",
+      "sha256": "24e98c68779ee57d511620172a53ed3993bfdf94bf5f8cc1860484d07306b3c3",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Italic-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Italic-Latin2.woff",
+      "bytes": 25560,
+      "mediaType": "font/woff",
+      "sha256": "ffffe95dd44f7e4e7c3cb17a38764e36f8a70d68e2652964d6cbd5f4b437b044",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Italic-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Italic-Latin3.woff",
+      "bytes": 8780,
+      "mediaType": "font/woff",
+      "sha256": "3675b67eeeffe1a70eee2aeb80651c130a061c4be9b2053d3298ea1001e8a581",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Italic-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Italic-Pi.woff",
+      "bytes": 11544,
+      "mediaType": "font/woff",
+      "sha256": "34cab0e6510fdb10340405876e38c72097799c3693dce54bd5e9e99c0b6d8b26",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Light-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Light-Latin1.woff",
+      "bytes": 24736,
+      "mediaType": "font/woff",
+      "sha256": "3974674d05b7aa5499f31084bd6c90a1baf99bc8cc21f424b2fa8d1bc84cb073",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Light-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Light-Latin2.woff",
+      "bytes": 23956,
+      "mediaType": "font/woff",
+      "sha256": "ea17a0df87c5b61cd583d97e2344efd7c62917fb8076a18ea6846476d6cc9374",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Light-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Light-Latin3.woff",
+      "bytes": 8216,
+      "mediaType": "font/woff",
+      "sha256": "8dc28d921b71531bb349f58129f643f4193301540b26eb42b8434998928e9519",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Light-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Light-Pi.woff",
+      "bytes": 10892,
+      "mediaType": "font/woff",
+      "sha256": "b4e7a54893ed3a7da0e5a22253d6fcd5122ad4f4f52a656053ebbf892943c720",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-LightItalic-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-LightItalic-Latin1.woff",
+      "bytes": 26228,
+      "mediaType": "font/woff",
+      "sha256": "af095b4c38b7d22dfbe338f23f2c606a00e547cd814e742e9d4294453e2c32b5",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-LightItalic-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-LightItalic-Latin2.woff",
+      "bytes": 25668,
+      "mediaType": "font/woff",
+      "sha256": "a08eee7d3a1be30a965820917d6e8fe8e1bebde85541534872d68537bfbf4b22",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-LightItalic-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-LightItalic-Latin3.woff",
+      "bytes": 8732,
+      "mediaType": "font/woff",
+      "sha256": "237a4c4e0945554c3e0470955f6b35bb998b353567f1eac7e09aaed02a56058c",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-LightItalic-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-LightItalic-Pi.woff",
+      "bytes": 11604,
+      "mediaType": "font/woff",
+      "sha256": "778bc0a69b53487c99bf96338c85fba3266e19ff11a72551d881040cc71afd7a",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Regular-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Regular-Latin1.woff",
+      "bytes": 24080,
+      "mediaType": "font/woff",
+      "sha256": "8c4c4bf16fea068495f96b498190d322b0166cfae813dd9f62ea219056d1d6ce",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Regular-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Regular-Latin2.woff",
+      "bytes": 23908,
+      "mediaType": "font/woff",
+      "sha256": "a5a2f058a31574b0becf80701559bee94471c31028ae7d080fdb76b9acfcb976",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Regular-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Regular-Latin3.woff",
+      "bytes": 8188,
+      "mediaType": "font/woff",
+      "sha256": "4f73fd9dee2ea8b8609112eca6337f61be0fba812a8965b84887316a4006d2dc",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Regular-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-Regular-Pi.woff",
+      "bytes": 10824,
+      "mediaType": "font/woff",
+      "sha256": "d9407ae981ae9cf08986436f17376330adb81f68a9bc25a0290fb53bdacafe92",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBold-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBold-Latin1.woff",
+      "bytes": 24992,
+      "mediaType": "font/woff",
+      "sha256": "9862740e82682483dd2f6baf4788d9e9661e84570fb130466519fd16079a5230",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBold-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBold-Latin2.woff",
+      "bytes": 24640,
+      "mediaType": "font/woff",
+      "sha256": "9b25735785adb31bfac138d45706e5a822930728054235175d1665da4b2bc711",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBold-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBold-Latin3.woff",
+      "bytes": 8544,
+      "mediaType": "font/woff",
+      "sha256": "d7d14d6b73ec3430c469f3dc762c2fd7a13622ca6fe5f258a34c4a801caba274",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBold-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBold-Pi.woff",
+      "bytes": 10900,
+      "mediaType": "font/woff",
+      "sha256": "72d5c5286bf42a1e524707faec5994bc250b23d7daf74977a15a7c948b6bf2b7",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBoldItalic-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBoldItalic-Latin1.woff",
+      "bytes": 27104,
+      "mediaType": "font/woff",
+      "sha256": "59ae1dac22e6df3e4e63a432468200a403318e47d7aff8489e6be5154296e119",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBoldItalic-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBoldItalic-Latin2.woff",
+      "bytes": 26460,
+      "mediaType": "font/woff",
+      "sha256": "9b648559c6d932551e5d8c3d3cf540784cb9f9d4ea08d31dbe59cd1e14c8f780",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBoldItalic-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBoldItalic-Latin3.woff",
+      "bytes": 9012,
+      "mediaType": "font/woff",
+      "sha256": "c7ce47122ee389244df38edfc50552ae350be80ad20dce8381b4c5a41f0e035c",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBoldItalic-Pi (Filipe Roque's conflicted copy 2022-03-14).woff",
+      "bytes": 0,
+      "mediaType": "font/woff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/IBMPlexSerif-SemiBoldItalic-Pi.woff",
+      "bytes": 11560,
+      "mediaType": "font/woff",
+      "sha256": "6a7abb08ebbbff74ee7ed637f15b7a26d397e89826265a4c880bd4a054b36566",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/license (Filipe Roque's conflicted copy 2022-03-14).txt",
+      "bytes": 0,
+      "mediaType": "text/plain",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff/license.txt",
+      "bytes": 4360,
+      "mediaType": "text/plain",
+      "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Italic-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Italic-Latin1.woff2",
+      "bytes": 17952,
+      "mediaType": "font/woff2",
+      "sha256": "a6db79731f05d8e012ece3d356352cf242ba596c49d2b2c630ff2c0107dcd232",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Italic-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Italic-Latin2.woff2",
+      "bytes": 18316,
+      "mediaType": "font/woff2",
+      "sha256": "8aed27971a365b6f3127f8205ccd9aebf4bacb8139edaff50bab20320c0bb1c4",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Italic-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Italic-Latin3.woff2",
+      "bytes": 6400,
+      "mediaType": "font/woff2",
+      "sha256": "dc2b14a86c0f34d4fcbfa1597799f2e20cb9a9047c9c500fc840047ee26bd218",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Italic-Pi (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Italic-Pi.woff2",
+      "bytes": 8616,
+      "mediaType": "font/woff2",
+      "sha256": "c3369e2bd87006a85f9451432d3139ccdc0e7009a97467fd364819a2ea3832bf",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Light-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Light-Latin1.woff2",
+      "bytes": 17324,
+      "mediaType": "font/woff2",
+      "sha256": "9715938da4f531da48180b709d8d0093955f2055742cbf4861d355cb822771ad",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Light-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Light-Latin2.woff2",
+      "bytes": 17668,
+      "mediaType": "font/woff2",
+      "sha256": "762a67858c047985334e5f1ab59869e1870db41b2ebc83a8b31b8fe3cff04c48",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Light-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Light-Latin3.woff2",
+      "bytes": 6208,
+      "mediaType": "font/woff2",
+      "sha256": "57f88c5207faa07384e588efe2a2d8ae2594b241e6b95e139c7288d250920d7e",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Light-Pi (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Light-Pi.woff2",
+      "bytes": 8400,
+      "mediaType": "font/woff2",
+      "sha256": "64bcfc9263f856062d5a067f68e6aed861b043c49ac4bc355a976f4f067b617d",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-LightItalic-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-LightItalic-Latin1.woff2",
+      "bytes": 18508,
+      "mediaType": "font/woff2",
+      "sha256": "60cb562d2a5f32d409d1e3deac7b7de777e9cab91aa3a54ccb5cea9d65e8a09f",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-LightItalic-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-LightItalic-Latin2.woff2",
+      "bytes": 18516,
+      "mediaType": "font/woff2",
+      "sha256": "9aad8529bdf03f350c91a87b2214ef98a2ea1656902f46670ab92f6ae09355d4",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-LightItalic-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-LightItalic-Latin3.woff2",
+      "bytes": 6452,
+      "mediaType": "font/woff2",
+      "sha256": "7f2e7080932e62a5251eb1da340e8c572ab34991b2dfd2b29b3e3410117ec641",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-LightItalic-Pi (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-LightItalic-Pi.woff2",
+      "bytes": 8804,
+      "mediaType": "font/woff2",
+      "sha256": "52dbd26857c4045de06e1452ff0e29c23330b3bd23892176642ebee08eca2a08",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Regular-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Regular-Latin1.woff2",
+      "bytes": 16528,
+      "mediaType": "font/woff2",
+      "sha256": "ec4e6fd201e5a81014ce3cf02f6532919b66ca6da2ac4cc18b3f5b392faf94e8",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Regular-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Regular-Latin2.woff2",
+      "bytes": 17064,
+      "mediaType": "font/woff2",
+      "sha256": "d89a5f280155efb6f6a213400001e6ca758395e86a8e6efc9e4e090bd370765e",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Regular-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Regular-Latin3.woff2",
+      "bytes": 6044,
+      "mediaType": "font/woff2",
+      "sha256": "322ee2c441bf17d040eeed227fb08e746d4a2fbf32b7c523e0cd0f5aab5e8f13",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Regular-Pi (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-Regular-Pi.woff2",
+      "bytes": 8368,
+      "mediaType": "font/woff2",
+      "sha256": "847308efe872230f24cf8e6533a875eb8bfe28b07c2d77800c21439f5cd7ed76",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBold-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBold-Latin1.woff2",
+      "bytes": 17516,
+      "mediaType": "font/woff2",
+      "sha256": "b8f5be9202ab00f37d3271e07bcf5a2438bcfd5ae503930ed4d39f06a70c939e",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBold-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBold-Latin2.woff2",
+      "bytes": 17900,
+      "mediaType": "font/woff2",
+      "sha256": "d1c5a4d07c9509e8b2870c60c328b9cbd61d4d76f77886eaf258ed81c9f22dbd",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBold-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBold-Latin3.woff2",
+      "bytes": 6368,
+      "mediaType": "font/woff2",
+      "sha256": "fd3728720d385c3bcf1eac73bdc0c088a5797d3bec7770b317ee3e3ad1a60272",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBold-Pi (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBold-Pi.woff2",
+      "bytes": 8556,
+      "mediaType": "font/woff2",
+      "sha256": "9c340457ee4c998b961fb2d4a032c6d827997868705262a220cff21d8d0324ec",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBoldItalic-Latin1 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBoldItalic-Latin1.woff2",
+      "bytes": 18816,
+      "mediaType": "font/woff2",
+      "sha256": "421c307f50e89a09d3d9d427e5d605dcd9af19813dcf5793ebce8c4361ddf331",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBoldItalic-Latin2 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBoldItalic-Latin2.woff2",
+      "bytes": 18656,
+      "mediaType": "font/woff2",
+      "sha256": "a2c76e7c1c346ff9298acfca964c97030c6eb906445acf84f8b55ada968b35ad",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBoldItalic-Latin3 (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBoldItalic-Latin3.woff2",
+      "bytes": 6708,
+      "mediaType": "font/woff2",
+      "sha256": "467d64352fabfd256074cfd3aa4422edeb6ed09b0901aaf8db32049a64de12f0",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBoldItalic-Pi (Filipe Roque's conflicted copy 2022-03-14).woff2",
+      "bytes": 0,
+      "mediaType": "font/woff2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/IBMPlexSans-SemiBoldItalic-Pi.woff2",
+      "bytes": 8912,
+      "mediaType": "font/woff2",
+      "sha256": "0e77dbe8fbbcc9af958cbfe3a71152fc43adfea2f27fb5cd75224991368d8708",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/license (Filipe Roque's conflicted copy 2022-03-14).txt",
+      "bytes": 0,
+      "mediaType": "text/plain",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/IBM Plex/Sans/web/woff2/license.txt",
+      "bytes": 4360,
+      "mediaType": "text/plain",
+      "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/TASA_Orbiter/OFL.txt",
+      "bytes": 4517,
+      "mediaType": "text/plain",
+      "sha256": "fd6cb2d898a9e04da0802c60f0629ed2378479a0f93c9e40e9d8f9b2fb8328f8",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/TASA_Orbiter/README.txt",
+      "bytes": 2208,
+      "mediaType": "text/plain",
+      "sha256": "49d57c26cfa86bb25781fea8e62acdecd1354eebf0e7d761edbcf45b0f50dd53",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/TASA_Orbiter/TASAOrbiter-VariableFont_wght.ttf",
+      "bytes": 176460,
+      "mediaType": "font/ttf",
+      "sha256": "4ecab99980d9c57403f3f8bf26184095236f5745dea93c8e1e1a233076cf17c3",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/TASA_Orbiter/static/TASAOrbiter-Bold.ttf",
+      "bytes": 103644,
+      "mediaType": "font/ttf",
+      "sha256": "68f90850bc6befd64c566faa70823b91b83570e477fe2ba95d832cdaeaefae5a",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/TASA_Orbiter/static/TASAOrbiter-ExtraBold.ttf",
+      "bytes": 104568,
+      "mediaType": "font/ttf",
+      "sha256": "9667475f30492ad2fa9aade09b94cf24634dac3007764cff822ea3bff46bb776",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/TASA_Orbiter/static/TASAOrbiter-Medium.ttf",
+      "bytes": 103736,
+      "mediaType": "font/ttf",
+      "sha256": "9169854fc919b7782aa122a4187edd191c6d952744435c8ec73407ebea0900dd",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/TASA_Orbiter/static/TASAOrbiter-Regular.ttf",
+      "bytes": 103588,
+      "mediaType": "font/ttf",
+      "sha256": "c2adee56ef7ab30cad27d7f29c9682c56fc46ae6cc918a5ad75f02d4bb0b0a3d",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Fonts/TASA_Orbiter/static/TASAOrbiter-SemiBold.ttf",
+      "bytes": 103728,
+      "mediaType": "font/ttf",
+      "sha256": "ea9e4b8bb008c5319bd1b8c4db76a83c4e3880652d2cc9c5ade9c536456367df",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Guidelines/Pckup Brand Guidelines.pdf",
+      "bytes": 8185200,
+      "mediaType": "application/pdf",
+      "sha256": "c353efe1992e7eeb79d96198f1e8c097701eaba5bdb13ba35af7cbfb17e0f827",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Anything, Anytime, Anywhere/Anything, Anytime, Anywhere no period.png",
+      "bytes": 11813,
+      "mediaType": "image/png",
+      "sha256": "f3089f1c28e06868807639c9533ee04c0f02a23b8bcd7bffb177eb56baec53fc",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Anything, Anytime, Anywhere/Anything, Anytime, Anywhere no period.svg",
+      "bytes": 11187,
+      "mediaType": "image/svg+xml",
+      "sha256": "7c9dae16b566f292cf484235eb0a42ca4115506ce458f20942111c9c4d760132",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Anything, Anytime, Anywhere/Anything, Anytime, Anywhere no period@2x.png",
+      "bytes": 24293,
+      "mediaType": "image/png",
+      "sha256": "6b49a3e844ba39d6d46ceb03ec5b01bb99a771c8401036ec386289026c9163ad",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Anything, Anytime, Anywhere/Anything, Anytime, Anywhere no period@3x.png",
+      "bytes": 38237,
+      "mediaType": "image/png",
+      "sha256": "81ec49f187813aa52711ef9ced8c4ed44d5c4451271fa3d2a9a3b632830fa22f",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Anything, Anytime, Anywhere/Anything, Anytime, Anywhere..png",
+      "bytes": 11853,
+      "mediaType": "image/png",
+      "sha256": "49383f32590fc80c103b2ef8a97dcb177cfe362b080f5996000f4ec179809366",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Anything, Anytime, Anywhere/Anything, Anytime, Anywhere..svg",
+      "bytes": 11235,
+      "mediaType": "image/svg+xml",
+      "sha256": "20323e39fe72a6bec9fd11cba0d0e02fbb973c8bb952d99ef8285ac9a1714dac",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Anything, Anytime, Anywhere/Anything, Anytime, Anywhere.@2x.png",
+      "bytes": 24357,
+      "mediaType": "image/png",
+      "sha256": "97aa57db7fbc238671a4aeaa13b598251491f2469449c43b87f734bfab510edc",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Anything, Anytime, Anywhere/Anything, Anytime, Anywhere.@3x.png",
+      "bytes": 38326,
+      "mediaType": "image/png",
+      "sha256": "76e3d380f19b9d9ec6ef9fc6a7d27c886ac491748e7f04e5a7ef0a295906d2e0",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/4 Corners.png",
+      "bytes": 2491,
+      "mediaType": "image/png",
+      "sha256": "336839a1d3661938bf01c63c14b41ebbc2fe589595936b5f630d1c3387570b97",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/4 Corners.svg",
+      "bytes": 561,
+      "mediaType": "image/svg+xml",
+      "sha256": "885021f88fc64e0968abb7145f4619e26c0e81c6690fab6df472818dc3bff8bc",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/4 Corners@2x.png",
+      "bytes": 5395,
+      "mediaType": "image/png",
+      "sha256": "60f67ba3338a0f97cbd709b24db4f705a09a1e6671c46831553ba7d48f14d681",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/4 Corners@3x.png",
+      "bytes": 8746,
+      "mediaType": "image/png",
+      "sha256": "f9d3a55163873b02a1531f42363d17e29ebd3699e31326d1c22f1b3db1149d85",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x2/Icon-Dark@2x.png",
+      "bytes": 5076,
+      "mediaType": "image/png",
+      "sha256": "e6a779ef538ecf623209507d5851c25d26c2be82b68a8aab2098ad95ff2b14d3",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x2/Icon-Green@2x.png",
+      "bytes": 5149,
+      "mediaType": "image/png",
+      "sha256": "52d210da0bd6be54fcf0c95bf0cfd969c2ddb6134ad24295a5bb005a0cf096c0",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x2/Icon-Light@2x.png",
+      "bytes": 5166,
+      "mediaType": "image/png",
+      "sha256": "133ec2f6c4807bdcbd4a5f21d9bd0c648fa02c1067fefa7654c417969626b1ff",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x2/Icon-Orange@2x.png",
+      "bytes": 5155,
+      "mediaType": "image/png",
+      "sha256": "4ba4aaa1c273660eb0f9160d18265e44369127ae19a7d89bb7cff6dd22318eaf",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x3/Icon-Dark@3x.png",
+      "bytes": 8180,
+      "mediaType": "image/png",
+      "sha256": "e75bd05fdd556b552b19323fbad493534d33fd3a2d53c54cf0aad4225b8bf309",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x3/Icon-Green@3x.png",
+      "bytes": 8241,
+      "mediaType": "image/png",
+      "sha256": "e46a61d81d35ab27d8a2450a64d3ceac6d8b2f728fbb33f75ccd3608c2648207",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x3/Icon-Light@3x.png",
+      "bytes": 8152,
+      "mediaType": "image/png",
+      "sha256": "e78f3dac7c1154d087052cf5cfb746e963dff779657664498f34ea3fc06b8f6d",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x3/Icon-Orange@3x.png",
+      "bytes": 8266,
+      "mediaType": "image/png",
+      "sha256": "4705880e2866080ce6990749824ba04d73f60ed64e33094edd291fa19cf89dd9",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG/Icon-Dark.png",
+      "bytes": 2495,
+      "mediaType": "image/png",
+      "sha256": "db0f11aa70492ee78ffff33204ae7e0451b4b8699969e6b7d59b549488bbf37d",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG/Icon-Green.png",
+      "bytes": 2462,
+      "mediaType": "image/png",
+      "sha256": "7853f0c332ed28ca851ccd97260b5da151907b317a3a82a068ce3f77bb6b8e4d",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG/Icon-Light.png",
+      "bytes": 2474,
+      "mediaType": "image/png",
+      "sha256": "17fd4e06e1f33b294bb9d3d1be3694901be0d2d9ca942656353a29661c819864",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG/Icon-Orange.png",
+      "bytes": 2496,
+      "mediaType": "image/png",
+      "sha256": "7d3e0e29b4f9b2eba13f94016d4790057579071c07f1e2ac2eb8c4bcd12302d1",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Dark.svg",
+      "bytes": 677,
+      "mediaType": "image/svg+xml",
+      "sha256": "cb1d2ef3de721ce40bf6ca02095cbc6bf1b32b2eee9107911bd7e84048bef621",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Green.svg",
+      "bytes": 656,
+      "mediaType": "image/svg+xml",
+      "sha256": "2f9d7e5e1b32aac717a9653d20a098852b05761dae8505a5d2e9558dfb87e445",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Light.svg",
+      "bytes": 677,
+      "mediaType": "image/svg+xml",
+      "sha256": "838b0a6c133ec81356cf564ef78d4d86bf51e58a546e089f9ba92fd175626cdb",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Orange.svg",
+      "bytes": 677,
+      "mediaType": "image/svg+xml",
+      "sha256": "0d86e94093887466258e53f82357ff7595fefd55487185a27698f68d880142c2",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Logo/PNG x2/pckup-logo-dark@2x.png",
+      "bytes": 14915,
+      "mediaType": "image/png",
+      "sha256": "344acdc3eb0e7256d9894d00c67f6bbd01b1ae64f7d1c6c57cf9430b258425f8",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Logo/PNG x2/pckup-logo-light@2x.png",
+      "bytes": 14903,
+      "mediaType": "image/png",
+      "sha256": "9f06944fd3ead72ca932b0162a3c9ad3ebd098f5546af2a2aa8d5eec0a52456d",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Logo/PNG x3/pckup-logo-dark@3x.png",
+      "bytes": 23604,
+      "mediaType": "image/png",
+      "sha256": "c696059d08ab80ad4e53f53f8b1eb789e11fa6e3c34569ee06ee072bc488c2ba",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Logo/PNG x3/pckup-logo-light@3x.png",
+      "bytes": 23563,
+      "mediaType": "image/png",
+      "sha256": "0edc9ac6e93dc889d8b186738d4bc53641d0a07c07c9cbcec6fc3c26f65d3d89",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Logo/PNG/pckup-logo-dark.png",
+      "bytes": 6846,
+      "mediaType": "image/png",
+      "sha256": "98d3d621622464c2e885bfeae7162e6eb19f2392dfb06f3da6ef8d667c546326",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Logo/PNG/pckup-logo-light.png",
+      "bytes": 6807,
+      "mediaType": "image/png",
+      "sha256": "68a16dee6bccb96a6328b2df6c2788aebb9b9215c38e197a82400a5e77ea70cf",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Logo/SVG/pckup-logo-dark.svg",
+      "bytes": 1996,
+      "mediaType": "image/svg+xml",
+      "sha256": "eb9d44756f78f2e1b3d33ec507897fc1e39a2b0bcd80940f475fed65523029af",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Logo/SVG/pckup-logo-light.svg",
+      "bytes": 1996,
+      "mediaType": "image/svg+xml",
+      "sha256": "65d384b568756a9a5bfc20c3df7711409856cb3072236036d1ca319865cf1e5b",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo).zip",
+      "bytes": 371135,
+      "mediaType": "application/zip",
+      "sha256": "3eaa136b29ead33aa7ce3aff74fab8cd5512d84289fdac84a8f6c9a22161a7c8",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG 2x/Pckup-Powered by-logo-all-gray@2x.png",
+      "bytes": 23879,
+      "mediaType": "image/png",
+      "sha256": "d21aba28a6841ee9941a969f72564b7d61a03f2805be685eacc03512d1f041e5",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG 2x/Pckup-Powered by-logo-all-orange@2x.png",
+      "bytes": 25837,
+      "mediaType": "image/png",
+      "sha256": "c5bd09b955ff8795b5dbaab1dbdb3741c75ddb5106301c265920128888c1b780",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG 2x/Pckup-Powered by-logo-all-white@2x.png",
+      "bytes": 20593,
+      "mediaType": "image/png",
+      "sha256": "0576ba14db7c850406b9373058f00d63b73f0d19080d4a62501a0eebd5f1fb2f",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG 2x/Pckup-Powered by-logo-official-final@2x.png",
+      "bytes": 23973,
+      "mediaType": "image/png",
+      "sha256": "ff3c4a280fb4c894c919ddc5b8dd62c2c865dcd424f64f601938148f3bde42eb",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG 2x/Pckup-Powered by-logo-white-letters@2x.png",
+      "bytes": 21020,
+      "mediaType": "image/png",
+      "sha256": "640e42facfd872090425024e25e4f9ca02694e8f9a60b60e41aa29beb2e2a3f3",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG 3x/Pckup-Powered by-logo-all-gray@3x.png",
+      "bytes": 37127,
+      "mediaType": "image/png",
+      "sha256": "0490d747dee60f1350335a80b7881df2c392f29d9cba4a23aea7831e23f884c5",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG 3x/Pckup-Powered by-logo-all-orange@3x.png",
+      "bytes": 40124,
+      "mediaType": "image/png",
+      "sha256": "96a8dc4b65fe56ca5b33ad98750db6712c724a531b3fb0d0d9b33f4438df56fc",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG 3x/Pckup-Powered by-logo-all-white@3x.png",
+      "bytes": 32470,
+      "mediaType": "image/png",
+      "sha256": "0575b387dcce5ea1af71f6a02c77eefe69465cafe672ebe2373cbeefd2e922e9",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG 3x/Pckup-Powered by-logo-official-final@3x.png",
+      "bytes": 37200,
+      "mediaType": "image/png",
+      "sha256": "cce2fa58c2eeaa4e96ad0aff21a587c7bd33a107a64510bc84c7c6af03f91a24",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG 3x/Pckup-Powered by-logo-white-letters@3x.png",
+      "bytes": 32343,
+      "mediaType": "image/png",
+      "sha256": "05f39be82e0b09f24e0816fb37c61bcf7fd3a064d3075b4406f038487609b59e",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG/Pckup-Powered by-logo-all-gray.png",
+      "bytes": 11296,
+      "mediaType": "image/png",
+      "sha256": "1c5fb534f339f8da95b51f0f10ebd5287ed0921760504f0208d7b55ad7369bfe",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG/Pckup-Powered by-logo-all-orange.png",
+      "bytes": 12471,
+      "mediaType": "image/png",
+      "sha256": "bbc3e45f17832c7418b2af03f636ad48453ecfac70a86fbfd61b7717c8cd47cc",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG/Pckup-Powered by-logo-all-white.png",
+      "bytes": 9537,
+      "mediaType": "image/png",
+      "sha256": "348b25e130d9c54cf3a941b22951bed35e23577314a41ef08eece577595cc132",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG/Pckup-Powered by-logo-official-final.png",
+      "bytes": 11358,
+      "mediaType": "image/png",
+      "sha256": "ee21a45069d4e565908f3cadba45526b290a51be543c86db6565dc6a0b1fe8a6",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/PNG/Pckup-Powered by-logo-white-letters.png",
+      "bytes": 9940,
+      "mediaType": "image/png",
+      "sha256": "bb95a0f12ebe0bd15e1ba3fcf7d510ecb7de88d57aadcc8a16cfdf2a88926986",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/SVG/Pckup-Powered by-logo-all-gray.svg",
+      "bytes": 14080,
+      "mediaType": "image/svg+xml",
+      "sha256": "78bc5b14ce2fb9e552d2d0f56399441da684559032b6c73d3044c1c35d6090fb",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/SVG/Pckup-Powered by-logo-all-orange.svg",
+      "bytes": 14075,
+      "mediaType": "image/svg+xml",
+      "sha256": "72b904bef416ec36818ac85f02e5827d0c9d308989f641a36b972d59e173fca5",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/SVG/Pckup-Powered by-logo-all-white.svg",
+      "bytes": 14033,
+      "mediaType": "image/svg+xml",
+      "sha256": "76b6f8b2b9538c3c77902f9b11d5c03c1a01126d46e3747663384fd6eaf04e89",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/SVG/Pckup-Powered by-logo-official-final.svg",
+      "bytes": 14080,
+      "mediaType": "image/svg+xml",
+      "sha256": "5efc7969629241795134a92ebb91601d37278126610eaf75d9015db85e4ec2a0",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo (Bigger Senpex Sublogo)/SVG/Pckup-Powered by-logo-white-letters.svg",
+      "bytes": 14035,
+      "mediaType": "image/svg+xml",
+      "sha256": "7c3a62ad069182c65c89e656eeeaee73717588891b20f81b1c50f0207237e80a",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo/PNG x2/Pckup-Powered by-logo@2x.png",
+      "bytes": 19470,
+      "mediaType": "image/png",
+      "sha256": "79ba98fcc366a07460058b3f6a85c69022759ab7c730b1ec473cf4d493d9b0a8",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo/PNG x3/Pckup-Powered by-logo@3x.png",
+      "bytes": 30573,
+      "mediaType": "image/png",
+      "sha256": "dc7ecf46f93536d402668dcc10eb76d7c3be90e51fe0788a06dd175843d40b86",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo/PNG/Pckup-Powered by-logo.png",
+      "bytes": 9110,
+      "mediaType": "image/png",
+      "sha256": "713d10d9b26ec71575421165e3a13031dd7916a65771be0caabb704647843ef6",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Logos/Powered By Logo/SVG/Pckup-Powered by-logo.svg",
+      "bytes": 8443,
+      "mediaType": "image/svg+xml",
+      "sha256": "17dd169fd41008e0b87e235d525ac200654b086035aea90c92e1dd288ef1dc8a",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Motion/Pckup_LogoAni_Full.mp4",
+      "bytes": 1695885,
+      "mediaType": "video/mp4",
+      "sha256": "dd5de018cc0213385df810ae7e10f18823ff8a543d9567e671b8a4d6b78bf761",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Motion/Pckup_LogoAni_Icon.mp4",
+      "bytes": 327851,
+      "mediaType": "video/mp4",
+      "sha256": "c437582f8a0c95d169fa56a1dc59a8618eab685b9470ca750183c6a50e92fa8d",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Motion/_AE/Pckup_04 folder/Pckup_04.aep",
+      "bytes": 533054,
+      "mediaType": "application/octet-stream",
+      "sha256": "b09972ab1d342ee0fecb874e9640cfc57ddce16ede4c52c04be9e9344074b9e6",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Identity/Motion/_AE/Pckup_04 folder/Pckup_04Report.txt",
+      "bytes": 496,
+      "mediaType": "text/plain",
+      "sha256": "e84f6768d95f92d1ed320812a6d2939e7419dfb737afab8852576c446c5171cc",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Brand Strategy/Pckup Brand Strategy.pdf",
+      "bytes": 5098787,
+      "mediaType": "application/pdf",
+      "sha256": "f167e1238ef919fab0d1e0bc777b79240b80b5ce1200971d7c12272ca9c7fc3b",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Clip path group.svg",
+      "bytes": 14713,
+      "mediaType": "image/svg+xml",
+      "sha256": "32d365302017149fd0ddcc7a98e89e7720c9ca4e960e40c16d22a1e811464eeb",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Pckup SVG Powered by Senpex.svg",
+      "bytes": 7430,
+      "mediaType": "image/svg+xml",
+      "sha256": "cc466d2fbf3d30c6bcc45108473c680ade9773f6f75927d6b023a1a6fa5cef51",
+      "includedInPublicRepo": false
+    },
+    {
+      "path": "source/official-2025/Union.svg",
+      "bytes": 14507,
+      "mediaType": "image/svg+xml",
+      "sha256": "597f3ca65cf4b49cb018cd3ccbfe7a3639a3157ce6802e5ccd5c1f437ad5a4b1",
+      "includedInPublicRepo": false
+    }
+  ]
+}
