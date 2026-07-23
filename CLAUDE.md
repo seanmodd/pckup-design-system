@@ -33,8 +33,8 @@ This repository is the canonical design reference for Pckup.
 
 Pckup is precise, energetic, reliable, human, and modern. Interfaces should feel
 operationally confident rather than decorative: clear hierarchy, generous
-space, strong typography, meaningful orange accents, deep green anchors, and
-direct status language.
+space, strong typography, meaningful orange accents, confident black anchors,
+and direct status language.
 
 ## Validation
 

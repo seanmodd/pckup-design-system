@@ -347,8 +347,6 @@ for (const [pathName, record] of tokenMap) {
 
 const officialPalette = {
   "color.primitive.brand.orange": "#f14108",
-  "color.primitive.brand.green": "#084d53",
-  "color.primitive.brand.red": "#731818",
   "color.primitive.brand.creme": "#efecd9",
   "color.primitive.brand.orange-light": "#f78129",
   "color.primitive.brand.black": "#2d2d2d",
@@ -369,11 +367,22 @@ for (const [pathName, expectedHex] of Object.entries(officialPalette)) {
   }
 }
 
+const brandPrimitivePaths = [...tokenMap.keys()].filter((pathName) =>
+  pathName.startsWith("color.primitive.brand.")
+);
+if (brandPrimitivePaths.length !== Object.keys(officialPalette).length) {
+  fail(
+    `The official palette must contain exactly ${Object.keys(officialPalette).length} colors`
+  );
+}
+
 const requiredPaths = [
   "color.semantic.text.primary",
   "color.semantic.text.on-brand",
   "color.semantic.action.primary-background",
   "color.semantic.focus.outer",
+  "color.semantic.status.success-background",
+  "color.semantic.status.danger-background",
   "typography.hero",
   "typography.display-l",
   "typography.heading-2",
@@ -396,8 +405,6 @@ for (const pathName of requiredPaths) {
 
 const cssPaletteVariables = {
   "--pckup-color-brand-orange": "#F14108",
-  "--pckup-color-brand-green": "#084D53",
-  "--pckup-color-brand-red": "#731818",
   "--pckup-color-brand-creme": "#EFECD9",
   "--pckup-color-brand-orange-light": "#F78129",
   "--pckup-color-brand-black": "#2D2D2D",

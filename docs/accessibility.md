@@ -42,10 +42,10 @@ Pckup experiences meet WCAG 2.2 Level AA across web and mobile.
 
 | Foreground | Background | Ratio |
 | --- | --- | ---: |
-| White `#FFFFFF` | Green `#084D53` | 9.56:1 |
-| White `#FFFFFF` | Deep Red `#731818` | 11.21:1 |
+| White `#FFFFFF` | Black `#2D2D2D` | 13.77:1 |
 | Ink `#111111` | Orange `#F14108` | 4.95:1 |
 | Black `#2D2D2D` | Light Orange `#F78129` | 5.33:1 |
+| White `#FFFFFF` | Action Orange `#B12D00` | 6.47:1 |
 | White `#FFFFFF` | Information `#175CD3` | 5.99:1 |
 
 Pckup Black on Orange and White on Orange are not approved for normal-sized

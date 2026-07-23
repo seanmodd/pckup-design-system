@@ -52,7 +52,7 @@ When two files appear to conflict, follow this order:
 6. The private-source provenance catalog in `source/inventory.json`
 
 The original source archive remains intact in controlled private storage. Its
-277-file checksum catalog is included for provenance. Canonical files resolve
+273-file public checksum catalog is included for provenance. Canonical files resolve
 source typos, ambiguities, accessibility gaps, and missing digital-system rules
 without altering the originals.
 

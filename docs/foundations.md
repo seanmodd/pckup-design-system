@@ -2,10 +2,9 @@
 
 ## Color
 
-Use the official eight-color palette through semantic tokens. Orange builds
-recognition; Green creates confident accessible anchors; Creme adds warmth;
-Black, Light Grey, and Stone create a crisp operational base. Deep Red and
-Light Orange add controlled range.
+Use the official six-color palette through semantic tokens. Orange builds
+recognition; Creme adds warmth; Black, Light Grey, and Stone create a crisp
+operational base; and Light Orange adds controlled range.
 
 Never assume that a brand-color pairing is accessible. Follow the tested
 foreground/background pairs in `tokens/pckup.tokens.json`.

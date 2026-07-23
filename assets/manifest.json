@@ -16,12 +16,12 @@
     "publicRepository": "Only the files listed in this manifest are canonical public assets. Application-reference PNGs are excluded because their redistribution rights are unclear."
   },
   "summary": {
-    "fileCount": 21,
-    "totalBytes": 2570028,
+    "fileCount": 20,
+    "totalBytes": 2569372,
     "byMediaType": {
       "font/otf": 4,
       "font/ttf": 1,
-      "image/svg+xml": 12,
+      "image/svg+xml": 11,
       "text/plain": 2,
       "video/mp4": 2
     }
@@ -287,32 +287,6 @@
         "kind": "checksum-matched-private-source-inventory",
         "sourcePath": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Light.svg",
         "sourceSha256": "838b0a6c133ec81356cf564ef78d4d86bf51e58a546e089f9ba92fd175626cdb",
-        "sourceIncludedInPublicRepo": false
-      }
-    },
-    {
-      "id": "icon.tile.green",
-      "category": "icon",
-      "role": "icon-tile-variant",
-      "status": "canonical",
-      "priority": 4,
-      "path": "assets/logos/pckup-icon-green.svg",
-      "bytes": 656,
-      "mediaType": "image/svg+xml",
-      "sha256": "2f9d7e5e1b32aac717a9653d20a098852b05761dae8505a5d2e9558dfb87e445",
-      "usage": {
-        "purpose": "Special-use green self-contained icon tile.",
-        "useWhen": [
-          "Brand approval specifically calls for the green treatment."
-        ],
-        "avoid": [
-          "Do not treat the green as a general-purpose core palette token."
-        ]
-      },
-      "provenance": {
-        "kind": "checksum-matched-private-source-inventory",
-        "sourcePath": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Green.svg",
-        "sourceSha256": "2f9d7e5e1b32aac717a9653d20a098852b05761dae8505a5d2e9558dfb87e445",
         "sourceIncludedInPublicRepo": false
       }
     },

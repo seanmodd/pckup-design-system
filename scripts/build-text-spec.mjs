@@ -19,7 +19,7 @@ const text = markdown
 const preamble = [
   "PCKUP DESIGN SYSTEM",
   "Definitive implementation specification",
-  "Version 1.0.0",
+  "Version 1.1.0",
   "",
   "Machine-readable tokens: tokens/pckup.tokens.json",
   "Canonical assets: assets/manifest.json",

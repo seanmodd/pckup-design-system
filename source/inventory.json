@@ -17,8 +17,8 @@
     "brandStrategy": "source/official-2025/Brand Strategy/Pckup Brand Strategy.pdf"
   },
   "summary": {
-    "fileCount": 277,
-    "totalBytes": 20823601,
+    "fileCount": 273,
+    "totalBytes": 20807093,
     "byMediaType": {
       "application/octet-stream": 1,
       "application/pdf": 2,
@@ -28,8 +28,8 @@
       "font/ttf": 6,
       "font/woff": 96,
       "font/woff2": 48,
-      "image/png": 45,
-      "image/svg+xml": 18,
+      "image/png": 42,
+      "image/svg+xml": 17,
       "text/plain": 10,
       "video/mp4": 2
     }
@@ -1583,13 +1583,6 @@
       "includedInPublicRepo": false
     },
     {
-      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x2/Icon-Green@2x.png",
-      "bytes": 5149,
-      "mediaType": "image/png",
-      "sha256": "52d210da0bd6be54fcf0c95bf0cfd969c2ddb6134ad24295a5bb005a0cf096c0",
-      "includedInPublicRepo": false
-    },
-    {
       "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x2/Icon-Light@2x.png",
       "bytes": 5166,
       "mediaType": "image/png",
@@ -1608,13 +1601,6 @@
       "bytes": 8180,
       "mediaType": "image/png",
       "sha256": "e75bd05fdd556b552b19323fbad493534d33fd3a2d53c54cf0aad4225b8bf309",
-      "includedInPublicRepo": false
-    },
-    {
-      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG x3/Icon-Green@3x.png",
-      "bytes": 8241,
-      "mediaType": "image/png",
-      "sha256": "e46a61d81d35ab27d8a2450a64d3ceac6d8b2f728fbb33f75ccd3608c2648207",
       "includedInPublicRepo": false
     },
     {
@@ -1639,13 +1625,6 @@
       "includedInPublicRepo": false
     },
     {
-      "path": "source/official-2025/Brand Identity/Logos/Icon/PNG/Icon-Green.png",
-      "bytes": 2462,
-      "mediaType": "image/png",
-      "sha256": "7853f0c332ed28ca851ccd97260b5da151907b317a3a82a068ce3f77bb6b8e4d",
-      "includedInPublicRepo": false
-    },
-    {
       "path": "source/official-2025/Brand Identity/Logos/Icon/PNG/Icon-Light.png",
       "bytes": 2474,
       "mediaType": "image/png",
@@ -1664,13 +1643,6 @@
       "bytes": 677,
       "mediaType": "image/svg+xml",
       "sha256": "cb1d2ef3de721ce40bf6ca02095cbc6bf1b32b2eee9107911bd7e84048bef621",
-      "includedInPublicRepo": false
-    },
-    {
-      "path": "source/official-2025/Brand Identity/Logos/Icon/SVG/Icon-Green.svg",
-      "bytes": 656,
-      "mediaType": "image/svg+xml",
-      "sha256": "2f9d7e5e1b32aac717a9653d20a098852b05761dae8505a5d2e9558dfb87e445",
       "includedInPublicRepo": false
     },
     {

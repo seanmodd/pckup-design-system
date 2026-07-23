@@ -6,10 +6,13 @@ commit the PDFs, font package, ZIP archive, After Effects project, extracted
 logo collections, or other raw delivery files.
 
 `inventory.json` is the public provenance record for that private package. It
-retains all 277 historical filenames, byte sizes, media types, and SHA-256
+retains 273 historical filenames, byte sizes, media types, and SHA-256
 checksums while marking the source set and every file
 `includedInPublicRepo: false`. A catalog entry documents that a file existed in
 the received package; it does not grant redistribution rights.
+
+Four withdrawn icon color-variant files are intentionally omitted from the
+public provenance catalog.
 
 The current repository design system is definitive. Use its canonical
 manifests, tokens, documentation, components, and curated assets when the
@@ -37,7 +40,7 @@ rebuilds `assets/manifest.json` from public canonical files:
 node scripts/build-inventory.mjs
 ```
 
-An authorized maintainer can regenerate the 277-file provenance catalog by
+An authorized maintainer can regenerate the 273-file provenance catalog by
 pointing `PCKUP_SOURCE_DIR` at the external directory that represents the root
 of the original `official-2025` package:
 
